@@ -1,0 +1,16 @@
+MNEMOWORLD V2.8 · COMO COMEÇAR (WINDOWS)
+
+1. Faça um backup dos seus flashcards e do MnemoWorld anterior.
+2. Extraia todo o arquivo ZIP em uma pasta local.
+3. Execute INICIAR_WINDOWS.bat e aguarde a abertura do navegador.
+4. Acesse MnemoDuel e escolha seu baralho de estudos.
+5. Clique em Criar minhas cartas. Para cada flashcard, escolha uma entre 3 cartas aleatórias.
+6. Entre 5 e 10 novas criações, a Oficina oferece um bônus: escolha uma carta e uma melhoria.
+7. Com 10 cartas criadas você já pode jogar. Volte depois à Oficina para continuar.
+8. Para experimentar sem instalar, abra MnemoDuel_Arena_Demo.html no Chrome.
+
+Suas escolhas são salvas por ID da pergunta no navegador do aplicativo.
+Perguntas iguais em outros baralhos mantêm a mesma carta.
+As cartas criadas na versão V2.7 são migradas sem apagar seus dados.
+A demo HTML usa o armazenamento do navegador local e pode ficar separada do aplicativo.
+O FSRS, a biblioteca de estudos e a floresta permanecem no app.

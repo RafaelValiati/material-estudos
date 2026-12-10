@@ -1,0 +1,49 @@
+.mw-mana{display:inline-flex;align-items:center;gap:10px;flex-shrink:0;min-height:36px;padding:4px 12px;border:1px solid #987644;border-radius:9px;background:linear-gradient(180deg,#2e3244,#111925 50%,#172334);box-shadow:inset 0 1px #edc99555,inset 0 -2px #060c16,0 2px 6px #0008;color:#e8faff;font:700 16px/1 system-ui;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.mw-mana strong{font:inherit}.mw-mana small{display:block;font:700 8px/1.5 system-ui;letter-spacing:.14em;color:#afcfe4}.mw-mana .crystals{display:grid;grid-template-columns:repeat(4,10px);gap:2px 4px;align-items:center;direction:ltr}
+.crystals i{width:11px;height:12px;display:block;clip-path:polygon(50% 0,100% 36%,77% 81%,47% 100%,12% 77%,0 38%);background:conic-gradient(from 32deg,#d3ffff,#44c8ff 18%,#1788d8 35%,#023e90 50%,#1389eb 69%,#76e6ff 84%,#d3ffff);transition:filter .18s}
+.crystals i.spent{filter:grayscale(.8) brightness(.48)}.crystals i.locked{background:#384357;opacity:.45}
+.battle-aim{position:fixed;inset:0;pointer-events:none!important;z-index:16000;--aim:#ffb46a;--rim:#73311b;color:var(--aim)}
+.battle-aim[data-mode=damage]{--aim:#ff94b1;--rim:#78243f}.battle-aim[data-mode=heal]{--aim:#7cefc2;--rim:#185e51}
+.battle-aim svg{width:100%;height:100%;overflow:visible;display:none;filter:drop-shadow(0 3px 3px #0b0811bb)}.battle-aim.aim-moving svg{display:block}
+.battle-aim path{fill:none;stroke-linecap:round}.battle-aim .aim-edge{stroke:var(--rim);stroke-width:9}.battle-aim .aim-ribbon{stroke:var(--aim);stroke-width:5}.battle-aim .aim-stitch{stroke:#fff6dc;stroke-width:2;stroke-dasharray:3 10}.battle-aim .aim-head{fill:var(--aim);stroke:var(--rim);stroke-width:2}
+.aim-readout{position:absolute;display:none;padding:7px 11px;background:#121923f5;border:1px solid var(--aim);border-radius:7px;color:#fff;font:700 12px/1.2 system-ui;box-shadow:0 3px 14px #0007}.aim-moving .aim-readout{display:block}
+[data-aim-choice]{--aim-outline:#ffae69;outline:2px solid var(--aim-outline)!important;outline-offset:2px;cursor:crosshair!important}
+[data-aim-choice=damage]{--aim-outline:#ff97b6}[data-aim-choice=heal]{--aim-outline:#76ebbc}
+[data-aim-choice].aim-focus{outline-width:3px!important;box-shadow:0 0 0 6px #fffc,0 0 24px var(--aim-outline)!important}
+.aim-origin{filter:brightness(1.15)}body:has(.battle-aim) :is(.card-ghost,.md22-card-ghost,.md22-attack-ghost,.attack-ghost,.md22-drag-line,#attackSvg,.inspect,.md22-inspect){visibility:hidden!important}
+.aim-action{background:#222735;color:#ffe8bc;border:1px solid #967c53;border-radius:16px;padding:5px 12px;cursor:pointer;font:700 12px system-ui}
+.md-hit-number,.impact-digit{pointer-events:none}.md22-fullscreen .md-top-strip .mw-mana{flex:auto 0 0}
+@media(max-width:650px){.mw-mana{gap:5px;padding:4px 6px;font-size:13px}.mw-mana .crystals{grid-template-columns:repeat(4,7px);gap:1px 2px}.crystals i{width:8px;height:9px}}
+@media(min-width:800px){.mw-mana .crystals{grid-template-columns:repeat(8,11px);gap:3px}.mw-mana strong{font-size:18px}}
+.battle-aim .aim-readout{box-shadow:0 2px 10px #000c}
+body:has(.battle-aim) :is(.minion.md32-valid-target,.hero.md32-valid-target,.md-hero.md32-valid-target)::before,body:has(.battle-aim) .md-unit.md-targetable::after{content:none!important}
+body:has(.battle-aim) :is(.card[data-card],.md-hand-card){pointer-events:none!important}
+body:has(.battle-aim) :is(.card[data-card],.md-hand-card):not(.aim-origin){filter:brightness(.66);opacity:.6}
+[data-wounded=true] :is(.stat.hp,.md-unit-stats b:last-child){background:#7c293b!important;color:#ffe3d8!important;border-color:#ee7781!important}
+.impact-digit,.md22-fullscreen .md-hit-number{isolation:isolate;border-radius:48%;background:radial-gradient(ellipse,#953522 4%,#541b14 62%,transparent 73%);min-width:1.9em;text-align:center;color:#fff2b0;text-shadow:0 2px 0 #35100e,0 0 5px #541011}
+.battle-cast-note{margin:12px 18px 0;border-inline-start:3px solid #68bee9;padding:7px 12px;background:#111d2a;color:#e1effb;font:600 13px system-ui}
+.mw-hand-toggle{white-space:nowrap}
+.md22-fullscreen.mw-arena{grid-template-rows:46px minmax(0,1fr) 42px clamp(90px,12vh,119px)}
+.md22-fullscreen.mw-folded{grid-template-rows:46px minmax(0,1fr) 42px 0}
+.mw-arena [hidden]{display:none!important}
+.md22-fullscreen.mw-arena .md-player-line{display:flex;align-items:center;justify-content:flex-start;padding:0;background:none;box-shadow:none;border:none;min-width:0}
+.md22-fullscreen.mw-arena .md-player-line .md-ally-hero,.md22-fullscreen.mw-arena .md34-enemy-hp-panel .md-enemy-hero{display:flex;align-items:center;justify-content:space-around;gap:9px;padding:5px 10px;margin:0;min-width:118px;width:auto;height:52px;border-radius:14px;background:linear-gradient(150deg,#26364a,#132032);border:1px solid #b39765;color:#fff0cf}
+.md22-fullscreen.mw-arena .md-player-line .md-ally-hero{min-width:250px;max-width:100%;height:100%;min-height:44px}
+.md22-fullscreen.mw-arena .md-hero .hero-face{font-size:26px}
+.md22-fullscreen.mw-arena .md-hero .dock-name{display:grid;gap:4px;text-align:left;font:700 11px/1.15 system-ui;color:#ffe4b0}
+.md22-fullscreen.mw-arena .md-hero .dock-hp{display:block;font:800 15px/1 system-ui;color:#ffd7de}
+.mw-arena .mw-mana .crystals{grid-template-columns:repeat(4,9px);gap:2px 3px}.mw-arena .crystals i{width:9px;height:10px}
+.md22-fullscreen.mw-arena .md-hero .mw-mana{font-size:16px;gap:6px;padding:3px 7px}
+.md22-fullscreen.mw-arena .md-player-line .mw-mana small{font-size:8px}
+.game.mw-arena .hand-area{height:clamp(90px,17vh,145px)}
+.game.mw-folded{grid-template-rows:auto minmax(0,1fr) 0}
+.game.mw-arena .md33-demo-hero-dock{width:clamp(250px,23vw,350px)}
+.game.mw-arena .md33-demo-hero-dock .hero.ally{width:100%;min-height:52px;display:flex;align-items:center;gap:8px;padding-right:8px}
+.game.mw-arena .hero.ally .hero-name{min-width:0;flex:1}
+.game.mw-arena .hero.ally .hp-badge{position:static;order:2;font-size:13px;padding:4px}
+.game.mw-arena .hero.ally .mw-mana{order:3;padding:4px;gap:5px}
+.game.mw-arena .md34-enemy-hero .hero.enemy{min-height:55px;min-width:150px}
+@media(min-width:950px){.md22-fullscreen.mw-arena .md31-battle-row{grid-template-columns:repeat(5,minmax(80px,clamp(102px,12vw,168px)))}.game.mw-arena .md31-demo-row .lane{width:min(100%,1040px)!important;max-width:1040px!important}}
+@media(max-width:720px){.mw-hand-toggle{font-size:10px!important;padding:4px 7px!important}.game.mw-arena .topbar{flex-wrap:wrap;gap:3px}.game.mw-arena .top-actions{flex-wrap:wrap}.md22-fullscreen.mw-arena .md34-enemy-hp-panel .md-enemy-hero{min-width:86px}.md22-fullscreen.mw-arena .md34-enemy-hp-panel{gap:2px}}
+.mana-curve{display:flex;align-items:flex-end;gap:6px;padding:12px 16px;background:#121f30;border:1px solid #475572;border-radius:12px;color:#def3ff;margin:8px 0;max-width:460px}.mana-curve figcaption{align-self:center;font:700 13px system-ui;margin-right:10px}.mana-curve>div{display:grid;align-content:end;justify-items:center;gap:2px;flex:1}.mana-curve i{width:100%;max-width:24px;background:linear-gradient(#9bebff,#3284c6);border-radius:3px 3px 0 0}.mana-curve strong,.mana-curve small{font:700 10px system-ui}.mana-curve small{color:#a4c5e5}
+[data-finish=golden]{outline:3px double #f7d46f!important}[data-finish=lunar]{outline:3px double #bb94ff!important}[data-finish=jade]{outline:3px double #71e1b1!important}

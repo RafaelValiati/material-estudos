@@ -1,0 +1,656 @@
+"No 802.11, o que o Access Point faz com dados destinados a uma estação em modo de dormência (power-safe)?",Armazena a informação para encaminhar apenas quando o dispositivo voltar ao modo ativo.
+"No 802.11, o gerenciamento de potência serve para alterar a área de cobertura do sinal do Access Point?","Não, são conceitos totalmente diferentes. Serve apenas para economizar a energia do cliente."
+Qual é a associação direta para o padrão IEEE 802.11e?,IEEE 802.11e = QoS no Wi-Fi (Multimedia).
+[PRECAUÇÃO] Onde o QoS do 802.11e atua e qual o seu macete principal?,"Na subcamada MAC (camada de enlace), garantindo que tráfegos de maior prioridade tenham mais chance de emitir pacotes."
+Qual a principal diferença prática entre o MIMO (Wi-Fi 5) e o MU-MIMO (Wi-Fi 6)?,"O MIMO atende um dispositivo por vez usando múltiplas antenas (Single-User), enquanto o MU-MIMO permite que o roteador transmita para múltiplos dispositivos simultaneamente, acabando com a fila de espera."
+Como o OFDMA (Wi-Fi 6) se diferencia do antigo OFDM em relação à transmissão de dados?,"O OFDM usa todo o canal para enviar dados a um único dispositivo por vez. Já o OFDMA divide o canal em subcanais menores (Resource Units), entregando dados para vários dispositivos na mesma transmissão, o que aumenta muito a eficiência espectral."
+Qual é a teoria por trás do funcionamento do TWT (Target Wake Time) no Wi-Fi 6?,"Ele permite que os dispositivos fiquem em modo de baixa energia quando não estão em uso, ""acordando-os"" apenas no momento necessário para trocar dados e economizando bateria."
+Para que serve o protocolo WPA2?,"Serve para proteger o Wi-Fi, colocando uma senha na rede e criptografando os dados para evitar que vizinhos ou hackers invadam."
+Para que serve o primeiro protocolo WPA?,"Serve para dar uma segurança rápida no Wi-Fi, substituindo o antigo padrão WEP que era totalmente quebrado e fácil de hackear."
+"De forma bem simples, qual é a principal diferença de segurança entre o WPA2 e o WPA3?","O WPA2 permite que o hacker tente adivinhar uma senha fraca várias vezes de forma offline, enquanto o WPA3 bloqueia esse tipo de teste e protege a rede mesmo se a senha for simples."
+Qual é o foco do funcionamento do protocolo CSMA/CD?,"Ele não evita a colisão, apenas detecta que ela aconteceu (escutando o meio enquanto fala), espalha um sinal JAM para avisar a rede e reinicia a transmissão."
+Como o protocolo CSMA/CA age para gerenciar o meio?,"Ele evita a colisão avisando com antecedência para os outros nós por quanto tempo ele vai ocupar o meio, fazendo a galera esperar a vez."
+Qual protocolo de acesso ao meio é utilizado nativamente pelas redes cabeadas Ethernet (IEEE 802.3)?,CSMA/CD (Collision Detection).
+"No Wi-Fi (802.11), qual é a lógica de funcionamento da função DCF (Função de Coordenação Distribuída)?",É o modo padrão onde os próprios dispositivos disputam o acesso ao meio de forma descentralizada usando o CSMA/CA.
+"No Wi-Fi (802.11), qual é a lógica de funcionamento da função PCF (Função de Coordenação de Ponto)?","É um modo centralizado e opcional onde o Access Point dita as regras, chamando cada dispositivo para transmitir sem que haja disputa pelo meio."
+Qual é o protocolo de acesso ao meio utilizado padrão pelas redes sem fio Wi-Fi (802.11)?,CSMA/CA (Collision Avoidance).
+Como a cifra de fluxo processa os dados para criptografia?,"Bit a bit (ou byte a byte), de forma contínua."
+Como a cifra de bloco processa os dados para criptografia?,Em blocos de tamanho fixo.
+O algoritmo RC4 é que tipo de cifra na criptografia?,Uma cifra de fluxo (stream cipher).
+Qual foi o primeiro algoritmo de criptografia utilizado em redes Wi-Fi (no protocolo WEP)?,RC4.
+Quais protocolos de segurança do Wi-Fi utilizavam o algoritmo RC4?,WEP e WPA (WPA1).
+Quais protocolos de segurança do Wi-Fi utilizam o algoritmo AES?,WPA2 e WPA3
+O algoritmo AES é classificado como que tipo de cifra?,Uma cifra de bloco (simétrica).
+O que é o SSID (Service Set Identifier) em redes sem fio?,É o nome/identificação de uma rede sem fio configurada no Access Point que a distingue das demais e permite a associação dos dispositivos.
+Onde é configurado o SSID de uma rede sem fio?,No Access Point (Ponto de Acesso).
+Quais informações o Access Point envia periodicamente nos quadros de sinalização antes da associação?,O SSID e o endereço MAC.
+O que acontece se o envio de quadros de sinalização do SSID for desabilitado?,A rede sem fio se torna oculta.
+Como um usuário se conecta a uma rede sem fio com SSID oculto?,Deve informar o SSID manualmente.
+Por que técnicas de segurança e autenticação são fundamentais em redes 802.11?,Porque utilizam um meio compartilhado onde qualquer dispositivo no alcance do sinal pode capturar o tráfego.
+O que é o IV (Initialization Vector) no protocolo WEP?,É um vetor de inicialização usado junto com a chave padrão para aumentar a aleatoriedade e dificultar a descoberta da senha.
+O que é o protocolo WEP?,Foi o primeiro protocolo padrão de segurança lançado para redes sem fio (em 1997) para criptografar o tráfego de dados.
+O que o TKIP faz com o IV e a senha a cada pacote enviado?,"Ele mistura o IV com a senha através de um algoritmo, gerando uma chave de criptografia única e dinâmica para cada pacote."
+Por que o aumento do IV para 48 bits no TKIP resolveu o problema de segurança do WEP?,"Porque gerou tantas combinações possíveis que os IVs praticamente pararam de se repetir na rede, impedindo o hacker de achar um padrão."
+Qual a diferença entre o TKIP e o RC4 no padrão WPA?,"O TKIP é o protocolo que gerencia e muda as chaves a cada pacote, enquanto o RC4 é o algoritmo matemático que realmente embaralha os dados por baixo."
+Qual a diferença entre o TKIP e o RC4 no padrão WPA?,"O TKIP é o protocolo que gerencia e muda as chaves a cada pacote, enquanto o RC4 é o algoritmo matemático que realmente embaralha os dados por baixo."
+Qual a relação entre o TKIP e o WEP?,"O TKIP não foi usado com o WEP, mas sim criado para o substituir (como base do WPA), aproveitando o mesmo hardware antigo através de uma atualização de software."
+Qual o tamanho máximo absoluto de chave suportado pelo algoritmo RC4 em bits e em bytes?,"2048 bits, que equivalem a 256 bytes."
+ual a principal fragilidade do protocolo WEP que motivou a evolução para o WPA e WPA2?,"O uso de chaves estáticas (fixas), que facilitava a interceptação e a quebra da criptografia por hackers."
+Por que o destino precisa exatamente da mesma chave usada na criptografia do RC4?,"Porque o RC4 é um algoritmo simétrico, ou seja, exige a mesma chave tanto para trancar na origem quanto para destrancar no destino."
+"Qual a diferença fundamental entre as versões ""Personal"" e ""Enterprise"" nos padrões WPA e WPA2?","A versão Personal usa uma senha única para toda a rede (doméstico), enquanto a Enterprise exige login e senha individuais para cada usuário (corporativo)."
+Qual padrão de controle de acesso é implementado na versão Enterprise (WPA/WPA2) para validar usuários individualmente?,O padrão 802.1X.
+Qual o tamanho do Vetor de Inicialização (IV) no protocolo TKIP (WPA)?,48 bits.
+O que é o padrão IEEE 802.11i na segurança Wi-Fi?,É a especificação técnica oficial que serviu de base para o WPA e foi implementada totalmente no WPA2.
+Por que o WPA é considerado apenas um subconjunto do padrão 802.11i?,"Porque ele foi lançado às pressas trazendo apenas o TKIP, sem implementar todos os recursos de segurança que o documento completo do 802.11i exigia."
+ual é o algoritmo de criptografia padrão do protocolo WPA2?,O AES.
+O que é o protocolo CCMP no padrão WPA2?,É o protocolo de segurança padrão e obrigatório do WPA2 (substituto do TKIP) que utiliza o algoritmo AES para garantir a confidencialidade e a integridade dos dados na rede.
+"Qual protocolo é utilizado obrigatoriamente pelo WPA2 para garantir a confidencialidade e integridade das mensagens, substituindo o TKIP?",O CCMP.
+O protocolo CCMP (nativo do WPA2) abandonou o antigo motor RC4 e passou a encriptar as mensagens com qual algoritmo mais robusto?,O algoritmo AES.
+"Qual é a ""trinca de ouro"" de nomenclaturas que você deve associar imediatamente na prova para questões de segurança moderna? wpa2",WPA2 + protocolo CCMP + algoritmo AES
+"Um mesmo dispositivo rodando várias aplicações (vídeo, download, abas) na rede Wi-Fi usa várias PTKs?","Não. A PTK é gerada por dispositivo/sessão (Camada de Enlace), então ela é única e protege todo o tráfego daquele aparelho simultaneamente."
+Qual é a diferença entre a PSK e a PMK no Wi-Fi (802.11)?,"A PSK é a senha em texto puro digitada pelo usuário (passphrase), enquanto a PMK é a chave mestra de 256 bits calculada a partir da combinação da PSK com o SSID (nome da rede)."
+Qual é a função da GTK (Group Temporal Key) no Wi-Fi?,Criptografar o tráfego em grupo (MULTICAST e BROADCAST) do Access Point (AP) para os clientes.
+Para que serve o 4-way handshake no padrão 802.11?,Para comprovar a posse da chave principal (PMK) sem transmiti-la pela rede e derivar as chaves de sessão (PTK e GTK) usadas na criptografia do tráfego.
+Qual é a principal função do padrão 802.1X na rede?,"Atuar como Controle de Acesso Baseado em Porta, bloqueando ou liberando a conexão física ou lógica."
+O Switch ou AP (Autenticador) no 802.1X consegue ler e validar as senhas ou certificados?,Não. Ele apenas mantém a porta trancada e aguarda a ordem de liberação do servidor.
+"Na prova, se disserem que o protocolo EAP verifica e valida as credenciais do usuário, a questão está certa ou errada?",Errada. O EAP apenas transporta (encapsula) as mensagens de autenticação.
+"Na arquitetura 802.1X, qual componente é o responsável real por checar o banco de dados e validar o usuário?",O Servidor de Autenticação (como o Servidor RADIUS).
+Qual é a principal exigência do método de autenticação EAP-TLS?,A utilização obrigatória de Certificados Digitais para validar tanto o cliente quanto o servidor.
+O que é o padrão 802.1X para fins de concurso?,É um framework de controle de acesso à rede baseado em porta (PNAC) que mantém o acesso bloqueado até que a identidade do usuário seja validada.
+"No framework 802.1X, qual é o papel do Suplicante (Supplicant)?",É o dispositivo do usuário (cliente) que está solicitando o acesso e apresentando as credenciais para entrar na rede.
+"No framework 802.1X, qual é o papel do Autenticador (Authenticator)?","É o equipamento de rede de borda (Switch ou Access Point) que atua como leão de chácara, bloqueando ou liberando a porta física/lógica."
+"No framework 802.1X, qual é o papel do Servidor de Autenticação?",É a autoridade central (geralmente um servidor RADIUS) que de fato valida as credenciais no banco de dados e ordena a liberação do acesso.
+Qual é a principal vulnerabilidade do WPA2-Personal (PSK) explorada em um ataque de dicionário?,"A captura dos pacotes do 4-way handshake pelo ar, o que permite ao atacante tentar adivinhar a senha de forma totalmente offline."
+Por que o ataque de dicionário após capturar o 4-way handshake é feito de forma offline?,"Para o atacante testar milhões de senhas por segundo usando o poder de processamento da sua própria máquina, sem os bloqueios ou a lentidão do roteador alvo."
+O que é o cabeamento horizontal (Horizontal Cabling)?,É a parte do cabeamento que liga a tomada de telecomunicações do usuário ao armário de telecomunicações do andar.
+O que é o cabeamento vertical (Backbone)?,"É a parte do cabeamento que interliga as salas de telecomunicações, salas de equipamentos e as entradas do edifício."
+Qual a principal característica do cabeamento estruturado em relação aos serviços suportados?,"Ele é independente de aplicação, permitindo que a mesma infraestrutura suporte voz, dados, imagem e sensores."
+Qual a diferença entre o cabeamento proprietário antigo e o estruturado atual?,"O proprietário usava cabos específicos para cada fabricante/serviço, enquanto o estruturado usa um meio único e padronizado (geralmente cabo UTP)."
+O que é a Área de Trabalho (Work Area) no cabeamento estruturado?,"É o local onde ficam os usuários e seus equipamentos terminais (PCs, telefones, etc.)."
+O que é a Sala de Telecomunicações (TR)?,É o ponto intermediário que abriga os switches de distribuição e conecta o Backbone ao Cabeamento Horizontal do andar.
+O que é a Sala de Equipamentos (ER)?,"É o local central que abriga os principais equipamentos ativos da rede, como servidores, roteadores principais e switches core"
+"O que é, tecnicamente, um Patch Cord?","É um cabo de par trançado flexível, com conectores RJ-45 nas duas pontas, usado para conexões temporárias ou manobras."
+Qual a função do Patch Panel no cabeamento estruturado?,Organizar e centralizar as conexões fixas que vêm das áreas de trabalho no rack da sala de telecomunicações.
+Qual a diferença entre Par e Par Trançado na norma NBR-14565?,"O Par é a definição genérica de dois condutores em linha balanceada, enquanto o Par Trançado especifica que esses condutores devem ser enrolados com um passo de torção regular."
+"Na NBR-14565, o termo ""Planta Interna"" refere-se ao projeto ou à localização?",Refere-se à localização física do cabeamento instalado dentro de um edifício.
+"Onde se localiza a ""Planta Externa""?","Do lado de fora do edifício, incluindo vias públicas e ligações entre prédios (campus)."
+O que é o Espaço Plenum em termos leigos?,É o compartimento (como vãos de forro ou piso) conectado aos dutos de ar por onde passa a ventilação e o cabeamento do prédio.
+O que são os Cabos Plenum?,"São cabos com capa especial que retardam a queima e não soltam gases tóxicos, evitando que a fumaça venenosa se espalhe pelos dutos em um incêndio."
+Explique a ordem dos componentes do cabeamento horizontal nesta imagem,"O sinal sai do Rack/Patch Panel (início), passa pelo Ponto de Consolidação (intermediário no forro/piso), chega na Tomada de Telecomunicações (ponto final na parede) e termina no Equipamento do Usuário (PC)."
+O que é o Ponto de Transição no cabeamento horizontal?,"É o local onde ocorre uma mudança na forma ou no tipo de cabo, como de um cabo circular para um cabo chato (flat)."
+Por que o UDP é rápido e não garante a entrega dos pacotes?,Porque ele é um protocolo sem conexão e não confiável (sem ACK).
+"Quem faz o controle de erros, fluxo e sequenciamento quando se usa o UDP?",A camada de aplicação.
+O que significa tecnicamente dizer que uma porta está pronta para receber requisições?,Significa que a porta está ABERTA (OPEN).
+Pergunta: Qual é a diferença estrutural do UDP em relação ao TCP no que diz respeito à garantia e controle de entrega de pacotes?,"Resposta: O UDP é não confiável e não orientado à conexão. Por ser focado em agilidade, ele não utiliza ACKs de confirmação, não garante a entrega e não faz o ordenamento ou sequenciamento dos pacotes."
+O que o UDP faz em relação a erros no pacote?,"Ele NÃO corrige, apenas detecta erros (e descarta o pacote)."
+Como funciona o estabelecimento de conexão no TCP antes do envio de dados?,3-way-handshake (aperto de mão de 3 vias).
+O que o TCP faz ao detectar pacotes perdidos ou duplicados?,Recupera os pacotes perdidos e descarta os duplicados.
+Qual é o nome das mensagens de confirmação de recebimento utilizadas pelo TCP?,Pacotes ACK (Acknowledgement).
+Qual técnica o TCP utiliza para realizar o controle de fluxo fim a fim?,Janela deslizante (Sliding Window).
+O TCP permite a transmissão de dados simultânea em ambas as direções. Qual o nome dessa característica?,Full-Duplex.
+O protocolo TCP possui suporte para a priorização de pacotes específicos?,"Sim, através da possibilidade de envio de dados urgentes (Urgente Flag)."
+"Por que o cabeçalho do TCP é maior e gera mais overhead (consumo de banda, memória e processamento) que o UDP?",Devido à implementação de recursos de controle (como conexões e confirmações).
+Para que servem os campos Source Port e Destination Port no cabeçalho TCP?,Identificar as portas de origem e destino (as aplicações que estão se comunicando).
+Para que serve o campo Sequence Number no cabeçalho TCP?,Identificar a ordem dos segmentos para garantir que o destino consiga remontar os dados na sequência certa.
+Para que serve o campo Ack Number no cabeçalho TCP?,Indicar o número de sequência do próximo octeto que o receptor ESPERA receber.
+Para que serve a FLAG URG no TCP?,Interromper a sequência e colocar o pacote em primeiro lugar na fila do buffer (dados urgentes).
+Para que serve a FLAG ACK no TCP?,"Confirmar o recebimento de um segmento (se estiver em 0, o campo Ack Number é ignorado)."
+A flag PSH (Push) do TCP quebra ou ignora a técnica da janela deslizante?,"Não, o PSH apenas força o envio imediato dos dados ignorando o buffer, mas respeita rigorosamente o limite da janela deslizante."
+Para que serve a FLAG RST (Reset) no cabeçalho TCP?,Reiniciar ou encerrar abruptamente uma conexão que apresentou problemas.
+"Após uma conexão ser derrubada pela FLAG RST, o que é necessário para abrir uma nova conexão?",O envio de bits (FLAG) SYN.
+Para que serve o campo WINDOW no cabeçalho TCP?,Indicar a quantidade de bytes que o emissor pode enviar antes de parar e esperar por uma confirmação (ACK)
+Qual campo do cabeçalho TCP é usado para detectar erros em todo o segmento?,Checksum.
+Para que serve o campo Urgent Pointer no cabeçalho TCP?,Indicar onde termina a mensagem urgente (que começou onde a FLAG URG foi ativada).
+Qual é a principal característica do protocolo TCP em relação ao estabelecimento de comunicação?,Orientado à conexão
+"No 3-way handshake do TCP, qual é a FLAG enviada na primeira mensagem (sinalização de abertura da origem)?",FLAG SYN
+"No 3-way handshake do TCP, quais são as FLAGS enviadas na segunda mensagem (resposta do destino)?",FLAGS SYN e ACK
+"No 3-way handshake do TCP, qual é a FLAG enviada na terceira mensagem (confirmação final da origem)?",FLAG ACK
+Como ocorre a sequência exata de mensagens do 4-way handshake do TCP?,FIN -> ACK -> FIN -> ACK
+Qual camada realiza a segmentação dos dados recebidos das camadas superiores?,Camada de Transporte
+Qual é o principal objetivo da segmentação na camada de transporte?,Evitar futuras fragmentações pela camada de rede
+O que significa a sigla MSS no contexto da camada de transporte?,Max Segment Size (Tamanho Máximo do Segmento)
+O tamanho do MSS é definido com base em qual parâmetro avaliado na rede?,MTU (Maximum Transmission Unit)
+Qual é o valor padrão do MTU na maioria das redes baseadas no protocolo Ethernet?,1500 bytes
+"Para calcular o MSS a partir do MTU de 1500 bytes, o que deve ser descontado?",O tamanho do cabeçalho da camada de rede
+"No fluxo de transmissão de dados do TCP, qual é a lógica básica do ACK?",O servidor manda o pacote e o cliente responde com o ACK indicando qual é o próximo octeto esperado
+"No protocolo TCP, o que o emissor inicia imediatamente após enviar um segmento?",Um timer de controle interno.
+"No TCP, o que acontece se o timer de controle interno expirar sem que o emissor receba o ACK (confirmação)?",O emissor faz a retransmissão do pacote.
+Qual é o termo técnico para o estouro do timer que gera a retransmissão de um pacote no TCP?,TIMEOUT.
+"No protocolo TCP, o que acontece no destino se o pacote de dados chegar corretamente, mas o ACK de resposta for perdido na rede?","Ocorre TIMEOUT no emissor, que retransmite o pacote, gerando uma duplicação no destino."
+"No protocolo TCP, como o receptor trata uma informação duplicada gerada pela perda de um ACK anterior?",O receptor descarta a informação duplicada e envia um novo ACK para o emissor.
+"No protocolo TCP, o que a chegada de apenas 1 ou 2 ACKs duplicados geralmente indica sobre o pacote?",Indica que o pacote foi apenas entregue fora de ordem (atrasado) e não perdido.
+"No protocolo TCP, qual é o principal benefício de exigir 3 ACKs duplicados em vez de retransmitir o pacote logo no primeiro ACK repetido?",Evitar retransmissões desnecessárias e desperdício de banda com pacotes apenas atrasados.
+"No protocolo TCP, qual certeza estatística o recebimento de exatamente 3 ACKs duplicados dá ao emissor?",A certeza de que o pacote foi realmente perdido na rede.
+"Qual mecanismo do TCP permite retransmitir um pacote imediatamente após 3 ACKs duplicados, sem ter que esperar o estouro do timer?",Retransmissão Rápida (Fast Retransmit).
+"No protocolo Go-Back-N, o que acontece com os pacotes que chegam certos após a perda de um segmento na sequência?",O receptor joga todos fora (descarta) e o emissor é obrigado a retransmitir tudo a partir do erro.
+"No protocolo SCTP, o que significa na prática dizer que ele é um protocolo ""confiável""?",Significa que ele garante a entrega dos dados exigindo uma confirmação de recebimento do receptor.
+Qual mecanismo o SCTP possui em comum com o TCP para garantir a confiabilidade da entrega?,O mecanismo de confirmação/reconhecimento de mensagens (ACK).
+Qual é a principal vantagem do MPLS sobre o roteamento IP tradicional?,Encaminha pacotes usando labels em vez de consultar o endereço IP a cada salto.
+Qual protocolo surgiu como alternativa ao IP puro para otimizar o roteamento com QoS?,MPLS (MultiProtocol Label Switching)
+Qual protocolo o MPLS surgiu para complementar/substituir na otimização do roteamento?,O protocolo IP puro.
+Qual é o principal objetivo do MPLS?,Otimizar o roteamento dos pacotes na rede.
+"Além de otimizar o roteamento, qual critério o MPLS busca atender?",Critérios de QoS (Qualidade de Serviço).
+Por que os fabricantes implementaram o MPLS?,Para melhorar o roteamento dos pacotes e oferecer suporte à QoS.
+"Por que o protocolo MPLS é frequentemente classificado como um protocolo de camada 2,5 no modelo OSI?",Devido à inserção do seu cabeçalho entre as camadas de enlace (camada 2) e de rede (camada 3)
+Quais são as duas formas ou níveis de camada em que o protocolo MPLS pode atuar dependendo da tecnologia?,"Na camada de enlace ou de forma intermediária entre as camadas de rede e enlace (camada 2,5)"
+O que é Engenharia de Tráfego (Traffic Engineering) no MPLS?,"É a capacidade de controlar o caminho dos pacotes para distribuir o tráfego, evitar congestionamentos e otimizar a rede."
+"Ao rodar sobre tecnologias como ATM e Frame Relay, como o MPLS lida com a estrutura para inserir seus rótulos?",Ele utiliza campos já existentes na estrutura dessas tecnologias
+"Quando o MPLS utiliza os campos já existentes do ATM e Frame Relay, em qual camada ele atua?",Na camada de enlace (camada 2
+O protocolo MPLS possui dependência de quais camadas (como enlace e rede) para funcionar?,"Nenhuma, ele é totalmente independente das camadas de enlace e rede (é genérico e universal)"
+Qual é o único requisito necessário nos equipamentos (roteadores ou comutadores) para o estabelecimento de uma rede MPLS?,O suporte ao protocolo MPLS por parte desses equipamentos
+O que determina a posição exata onde o cabeçalho MPLS será inserido na estrutura de dados?,A tecnologia utilizada na camada 2 (enlace)
+O que faz o campo Label Value (20 bits) no cabeçalho MPLS?,Guarda a informação do índice que será usado para o roteamento dos pacotes na rede
+O que faz o campo Exp ou QoS (3 bits) no cabeçalho MPLS?,"Define as classes de serviço, possibilitando a criação de até 8 classes diferentes"
+O que faz o campo S (1 bit) no cabeçalho MPLS?,Indica o empilhamento de rótulos e mostra qual é o rótulo superior
+O que faz o campo TTL (8 bits) no cabeçalho MPLS?,Indica o prazo de sobrevivência do pacote (com limite de 255 saltos) para impedir que ele fique em loop na rede
+O que fazem as tabelas de índices de rótulos no MPLS?,"São utilizadas para encaminhar pacotes, substituindo as consultas às tabelas de roteamento IP tradicionais."
+"O que os dispositivos utilizam no MPLS para encaminhar pacotes, substituindo as lentas consultas a tabelas de roteamento IP tradicionais?",Tabelas de índices de rótulos
+Por que o MPLS aumenta o desempenho do encaminhamento dos pacotes na rede?,Porque ele elimina o processamento do cabeçalho IP e as consultas a tabelas de roteamento tradicionais
+Como os dispositivos MPLS (switches ou roteadores) tratam os rótulos durante o percurso do pacote na rede?,Eles atualizam os rótulos a cada salto
+"Qual é a abrangência do significado de um rótulo MPLS na rede, já que ele é trocado a cada salto?",Tem significado local (e não global)
+"No MPLS, é possível utilizar o mesmo identificador de rótulo em subredes diferentes?","Sim, pois cada elemento interpretará o rótulo de maneira distinta"
+"O que ocorre quando vários pacotes utilizam o mesmo rótulo em um mesmo enlace ou ""subrede"" no MPLS?",Eles pertencem à mesma FEC (Forwarding Equivalence Class)
+Qual é a consequência prática para os pacotes que pertencem à mesma FEC (Forwarding Equivalence Class) e possuem a mesma classe de serviço?,Eles serão tratados pelos mesmos critérios de priorização
+Com base em quais informações as FECs (Forwarding Equivalence Classes) podem ser definidas no MPLS?,"Com base nos endereços, rotas ou serviços requeridos"
+"Quais dispositivos servem como ponto de entrada e saída da rede MPLS, sendo responsáveis por acrescentar e retirar os rótulos?",Os roteadores de borda (LER)
+O que faz o protocolo LDP (Label Distribution Protocol) dentro de uma rede MPLS?,É responsável pela distribuição dos rótulos (utilizado pelos roteadores de borda)
+O que faz o protocolo RSVP-TE (Resource reSerVation Protocol with Tunneling Extensions) no MPLS?,É responsável por checar o estabelecimento do circuito até a saída da rede
+Qual é a responsabilidade dos roteadores de borda (LER) dentro de uma rede MPLS?,"Servir como ponto de entrada e saída da rede, sendo responsáveis por acrescentar e retirar os rótulos"
+"Na rede MPLS, como são chamados os roteadores intermediários?",LSR (Label Switch Router).
+Qual é a função dos roteadores intermediários (LSR) na rede MPLS?,Interpretar os rótulos e realizar a comutação.
+Como são chamados os roteadores de borda (pontos de entrada e saída) na rede MPLS?,LER (Label Edge Router).
+Qual equipamento MPLS é responsável pela inserção e retirada dos rótulos?,Os roteadores de borda (LER).
+O roteador de borda (LER) lê apenas o protocolo MPLS?,"Não, ele deve interpretar tanto o protocolo MPLS quanto o protocolo externo à rede."
+O que é o NHLFE em um roteador MPLS?,É a entrada na tabela que mapeia o FEC ao próximo nó correspondente.
+O que o NHLFE mapeia na rede MPLS?,O FEC (Forwarding Equivalence Class) e o próximo salto (nó) do tráfego.
+Quantos mapeamentos NHLFE um FEC deve possuir no mínimo?,Pelo menos um.
+É possível existir mais de um NHLFE para um único FEC?,"Sim, para criar caminhos alternativos ou redundantes."
+"O que é a tabela NHLFE no MPLS?
+","Tabela de encaminhamento que define como encaminhar um pacote rotulado: próximo salto, interface de saída e operação no rótulo (push, swap ou pop)."
+Qual a função do LSP na rede MPLS?,Servir como rota virtual (túnel) para encaminhar os pacotes com base nos rótulos.
+Quais são as duas formas de determinar (desenhar) o caminho virtual LSP no MPLS?,Hop-by-hop e Explicit Routing.
+Como funciona a determinação de LSP via Hop-by-hop?,Cada nó intermediário (LSR) define o caminho salto a salto e informa aos vizinhos.
+Como funciona a determinação de LSP via Explicit Routing?,O roteador de borda (na entrada da rede) determina previamente todo o caminho específico que o pacote vai seguir.
+Qual modo de determinação de LSP é mais utilizado para aplicar Engenharia de Tráfego (TE)?,"Explicit Routing (LSP ordenado), pois permite forçar o pacote por caminhos alternativos."
+O LER (roteador de borda) precisa ser obrigatoriamente um roteador?,"Não. Pode ser um switch Layer 3 ou outro equipamento que suporte MPLS e roteamento, desempenhando a função de LER."
+"No modelo de Retransmissão Seletiva, o que acontece com os pacotes recebidos após uma perda?",Eles são armazenados em buffer esperando apenas o reenvio do pacote perdido.
+O que significa a capacidade de hierarquização no protocolo MPLS?,A capacidade de criar redes MPLS dentro de outras redes MPLS.
+Qual o conceito estrutural usado no MPLS para inserir novos rótulos em sequência?,Pilha (Stack) ou Label Stacking.
+"No empilhamento de rótulos (Label Stacking) do MPLS, a ordem de inserção dos rótulos faz diferença?","Sim, a ordem faz toda a diferença no encaminhamento dos pacotes."
+Qual campo do rótulo MPLS é analisado pelo equipamento para determinar o rótulo superior (prioritário) que deve ser retirado?,"O campo ""S""."
+Como funciona a técnica de verificação de paridade simples?,"Ela adiciona um bit extra à sequência para fazer com que a quantidade total de bits ""1"" seja sempre par (ou ímpar)."
+Em qual camada opera o Método de Soma e Verificação (Checksum) e por quais protocolos é mais usado?,"Opera na camada de transporte, sendo muito utilizado pelos protocolos TCP e UDP."
+Por que o Checksum exige pouco processamento em termos de cálculos?,"Porque a camada de transporte processa as informações a nível de software, exigindo um método leve."
+Como funciona o CRC (Verificação de Redundância Cíclica) e quais suas principais características de prova?,"Também chamado de código polinomial, opera na camada de enlace a nível de hardware e, apesar de exigir grande processamento por seus cálculos complexos, o padrão CRC-32 é o mais usado pelo IEEE."
+O que é a Distância de Hamming e como ela é calculada em prova?,"É a quantidade de bits diferentes entre duas palavras-código, calculada contando o número de bits '1' após realizar uma operação XOR entre elas."
+"Em relação ao processamento das máquinas, qual é a principal vantagem do uso de Jumbo Frames nas redes Gigabit?","Reduz o consumo de processamento, pois o envio de quadros maiores diminui a quantidade total de pacotes (e cabeçalhos) que a máquina precisa conferir e processar."
+O que é um Jumbo Frame e qual sua principal consequência para a rede?,"É um quadro com payload maior (até 9000 bytes), o que reduz a quantidade de pacotes enviados e diminui a carga de processamento das máquinas."
+Qual é o principal objetivo do padrão 802.az (Green Ethernet)?,Promover a economia de energia na utilização de serviços de rede e switches.
+Quais são as duas principais técnicas utilizadas pelos switches (via Green Ethernet) para economizar energia?,1) Colocar em modo sleep/standby as portas conectadas a computadores inativos/desligados. 2) Ajustar a potência de energia de acordo com o comprimento do cabo (cabos mais curtos recebem menos potência).
+Qual é a principal função do padrão 802.af?,"Permitir a transmissão de energia elétrica e dados pelo mesmo cabo de rede (par trançado), dispensando o uso de tomadas para equipamentos como câmeras e Access Points."
+Qual é a função do recurso de AUTO-NEGOCIAÇÃO nos equipamentos de rede?,"Permitir que os dispositivos negociem automaticamente, na inicialização do link, a velocidade e a forma de comunicação (Half Duplex ou Full Duplex) que serão utilizadas."
+Como funciona a mecânica do método de encaminhamento Store-and-Forward?,"Ele recebe e armazena o quadro inteiro em um buffer, verifica o tamanho (descarta se muito grande ou pequeno) e valida os erros através do cálculo de CRC antes de encaminhar ao destino."
+"Em relação à velocidade, qual é a principal característica de desempenho do método Store-and-Forward?","É o método de encaminhamento mais lento e que gera a maior latência na rede, pois exige o armazenamento e validação do quadro completo antes do envio."
+Como funciona a mecânica do método de encaminhamento Cut-Through (ou Fast Forward)?,Ele lê apenas os 6 primeiros bytes do quadro para identificar o endereço MAC de destino e já inicia o encaminhamento imediatamente.
+Quais são as principais características de desempenho e segurança do método Cut-Through?,"É o método mais rápido e com a menor latência da rede, porém não realiza nenhuma verificação de erros, podendo encaminhar quadros corrompidos."
+"No método Cut-Through, por que o endereço MAC de destino é lido logo nos 6 primeiros bytes do quadro, ignorando os 8 bytes de Preâmbulo e SFD?","Porque o Preâmbulo e o SFD são informações da Camada Física (Camada 1) e são descartados antes de subir. Para o switch (Camada 2 - Enlace), o quadro começa oficialmente no Endereço de Destino."
+Como funciona a mecânica do método de encaminhamento Fragment Free?,"Ele lê apenas os primeiros 64 bytes do quadro (o tamanho mínimo exigido) antes de encaminhá-lo, funcionando como um meio-termo entre o Store-and-Forward e o Cut-Through."
+Qual é a justificativa estatística e a vantagem do método Fragment Free ler apenas os primeiros 64 bytes?,"Estatisticamente, se não houver erro nessa porção inicial, dificilmente haverá no restante do quadro. Isso garante baixa latência enquanto consegue filtrar a grande maioria dos erros (como fragmentos de colisão)."
+"No método Fragment Free, por que o switch faz a leitura exata dos primeiros 64 bytes?","Porque 64 bytes é o tamanho mínimo de um quadro Ethernet válido e corresponde à janela de colisão da rede. Se ocorrer uma colisão, ela vai corromper o pacote justamente dentro dessa janela (gerando um fragmento menor que 64 bytes)."
+"Durante o roteamento de pacotes, qual endereço tem significado global (fim-a-fim) e, como regra geral, NÃO é alterado ao longo do caminho?",Endereço IP (Camada de Rede).
+Qual é o comportamento do Endereço MAC (Camada de Enlace) à medida que um quadro viaja passando por vários roteadores?,"Ele muda a cada salto (significado local), sendo descartado e reescrito por cada roteador no caminho."
+Qual é a clássica exceção de prova em que o Endereço IP é de fato modificado por um equipamento intermediário ao sair para a internet?,Quando ocorre o uso de NAT (Network Address Translation)
+"No modelo hierárquico, qual é o papel principal dos switches de Acesso em relação à topologia física da rede?",Prover a conexão direta e inicial (o ponto de entrada) para os dispositivos finais e terminais de usuários.
+Como a camada de Acesso atua na segurança inicial de uma rede local corporativa? (Switch),"Ela implementa os controles de acesso à rede, definindo quais dispositivos finais possuem as devidas permissões para se comunicar."
+"Quando uma rede corporativa utiliza VLANs, qual é a ação exata que o switch de acesso realiza nos quadros (frames) assim que os recebe do computador do usuário?",Ele marca os quadros com as TAGs (rótulos) indicando a qual VLAN aquele dispositivo pertence.
+Como a camada de Distribuição atua quando computadores de departamentos diferentes (em VLANs distintas) precisam de trocar informações?,"Ela atua como um roteador interno, realizando a separação efetiva e permitindo a comunicação (roteamento) entre essas diferentes VLANs."
+"Na prática, o que significa dizer que a camada de Distribuição ""agrega o tráfego"" que vem da camada de Acesso?","Significa que ela funciona como um funil ou ponto central, recolhendo os cabos/dados de vários switches de andar (Acesso) para organizar o fluxo antes de enviar para o resto da rede."
+Por que os equipamentos da camada de Distribuição precisam ser mais robustos (maior desempenho e capacidade) do que os da camada de Acesso?,"Porque eles funcionam como um ponto central que interliga vários switches de acesso ao mesmo tempo, aguentando o bolo de tráfego de todos eles somados."
+Em qual camada do modelo hierárquico é feita a implementação de políticas de controle de tráfego e filtros de segurança da rede local?,Camada de Distribuição.
+Qual é o principal objetivo de adotar o Modelo Hierárquico de Switches na arquitetura de uma rede local (LAN)?,Dividir a rede em camadas com funções específicas para facilitar o gerenciamento e garantir escalabilidade e desempenho.
+"Para garantir o altíssimo desempenho, é correto afirmar que os equipamentos da camada de Núcleo (Core) não realizam NENHUM tipo de verificação nos quadros e pacotes?","Falso. Embora não apliquem políticas de segurança (ACLs), eles realizam verificações básicas de integridade (como checagem de erros/FCS) e controle de roteamento (como TTL) via hardware."
+Qual é a função principal da camada de Núcleo (Core) no modelo hierárquico?,"Transportar grandes volumes de dados em altíssima velocidade (backbone) entre as grandes áreas da rede, evitando filtros de segurança para não gerar lentidão."
+Mentalize essa imagem,""
+Qual é a principal característica da comutação de circuitos? (Aula 02),Exige o estabelecimento prévio de um caminho dedicado e exclusivo de ponta a ponta antes da transmissão de dados.
+Qual a diferença matadora entre as restrições nas camadas de Acesso e Distribuição?,Acesso = Restrição física/porta (Port Security/MAC - foca em quem entra na rede). Distribuição = Restrição lógica/tráfego (ACLs/IP - foca para onde o tráfego pode ir).
+Quais são as 3 etapas obrigatórias e sequenciais da Comutação de Circuitos?,1. Estabelecimento do circuito (caminho dedicado fim a fim). 2. Transferência da informação. 3. Encerramento/Liberação do circuito.
+Qual a maior vantagem da Comutação de Circuitos?,"Garantia de banda e recursos (como o canal é 100% dedicado, não rola congestionamento durante a transmissão)."
+Qual a maior desvantagem da Comutação de Circuitos?,Desperdício de recursos (o canal fica preso mesmo se ninguém enviar nada) e atraso inicial para montar o circuito.
+Qual a diferença crucial sobre o caminho pelos nós entre circuitos e pacotes?,"Ambas passam por nós, mas circuitos têm o caminho previamente estabelecido (reservado) e pacotes NÃO (é decidido na hora)."
+Quais as principais vantagens da Comutação por Pacotes?,Maior eficiência no uso do meio compartilhado e capacidade de tratar erros nos nós intermediários.
+Quais as principais desvantagens da Comutação por Pacotes?,A informação geralmente demora mais (atraso no roteamento) e não há garantia de taxa de transmissão (pois a banda não é dedicada).
+O que significa uma rede (como o ATM) ser orientada a conexões?,Significa que ela obrigatoriamente estabelece um caminho lógico prévio antes de começar a enviar os dados.
+Quais são as principais características do protocolo ATM? (meio decoreba então pode só ler),"Comutação por células, orientado a conexões, assíncrono, alta velocidade (suporta voz, vídeo e dados) e pode ser aplicado tanto em LAN quanto em WAN."
+Como é feito o estabelecimento prévio do circuito virtual (como no ATM)?,"Através do envio de um pacote de configuração da origem ao destino, que passa pelos equipamentos intermediários reservando os recursos necessários."
+Como os dados são transmitidos na comutação por células (como no protocolo ATM)?,"Em pequenas parcelas de tamanho fixo, denominadas células."
+Mentalize essa imagem,""
+Qual a principal função do cabeçalho na célula ATM?,Identificar o circuito para que os equipamentos intermediários possam fazer a comutação.
+Por que a comutação das células ATM é extremamente eficiente nas provas de concurso?,Porque ela é feita a nível de hardware.
+Qual o tamanho total de uma célula ATM e como ela é dividida?,"53 bytes no total, sendo 5 bytes de cabeçalho e 48 bytes de dados (carga útil) (DECOREBA SÓ LEIA!)."
+Qual a principal vantagem do tamanho fixo das células no ATM?,Facilita a implementação nos roteadores.
+Qual o benefício do uso de pacotes pequenos na rede ATM?,"Não ocupam os canais por muito tempo, reduzindo o overhead e permitindo maior controle da qualidade de serviço (QoS)."
+"Em redes ATM, qual é a garantia em relação à ordem de chegada das células de um mesmo serviço?","Elas sempre chegarão em sequência, pois seguem uma rota definida previamente."
+"No ATM, caso ocorra a perda de células no circuito, de quem é a responsabilidade pela recuperação desses dados?",A recuperação das células perdidas é responsabilidade das camadas superiores.
+"Em redes ATM, qual é a garantia em relação à ordem de chegada das células de um mesmo serviço?","Elas sempre chegarão em sequência, pois seguem uma rota definida previamente."
+"No ATM, caso ocorra a perda de células no circuito, de quem é a responsabilidade pela recuperação desses dados?",A recuperação das células perdidas é responsabilidade das camadas superiores.
+"Na transmissão ATM, o que acontece com a sequência das células quando diferentes serviços são transmitidos no mesmo canal?","As células de serviços diferentes podem ser intercaladas, mas a sequência original é sempre mantida dentro de cada serviço."
+O ATM pertence ao modelo OSI ou à arquitetura TCP/IP?,"Não, ele é um modelo independente que possui 3 camadas próprias (Física, ATM e de Adaptação)."
+Mentalize essa imagem,""
+Qual é a função principal da Camada de Adaptação (AAL) no modelo ATM?,Receber pacotes de qualquer tamanho das camadas superiores e segmentá-los em células (e fazer a reorganização inversa).
+"Quais são as 3 principais funções da Camada de Adaptação (AAL) nas redes ATM? (Decoreba, só leia)","1. Segmentação e remontagem, 2. Controle de erros e 3. Controle de fluxo."
+Quais são as principais funções da Camada ATM?,"Tratar do transporte das células na rede, gerenciar os circuitos virtuais e realizar o controle de fluxo e congestionamento."
+A Camada ATM é a responsável por realizar a transmissão física dos dados nos cabos?,"Não, ela cuida apenas da lógica de transporte (roteamento e circuitos). A transmissão no cabo é função da Camada Física."
+Qual é a principal função da subcamada CS (Convergence Sublayer) na camada AAL?,Permitir que o ATM forneça serviços a diversos protocolos e aplicações.
+Qual é a responsabilidade da subcamada SAR (Segmentation and Reassembly) na camada AAL?,Dividir os pacotes em células na origem e reagrupá-los no destino.
+Para quais tipos de rede o protocolo ATM serve?,LAN e WAN (redes locais e de longa distância).
+Os protocolos X.25 e Frame Relay foram desenvolvidos principalmente para qual tipo de comunicação?,Redes WAN.
+O que é um circuito virtual em redes de computadores?,"É um caminho lógico pré-definido e orientado à conexão, no qual todos os pacotes seguem a mesma rota e chegam na mesma ordem"
+Qual a técnica de comutação das redes X.25 e sua orientação para o envio de dados (comutação e conexão)?,Comutação por pacotes e orientada à conexão (via circuitos virtuais).
+Quais são os dois tipos básicos de pacotes nas redes X.25? (só leia),De dados e de controle.
+Qual técnica o protocolo X.25 utiliza para realizar o controle de fluxo? (decoreba),Janela deslizante.
+"Além do controle de fluxo, as redes X.25 possuem a capacidade de controlar erros?","Sim, possuem controle de erros."
+"Nas redes X.25, os pacotes de dados são responsáveis por qual função principal?",Transportar a informação útil (payload) do usuário.
+"Nas redes X.25, os pacotes de controle servem para qual finalidade principal?",Gerenciar a rede (como abrir conexões e confirmar recebimentos).
+Qual a principal finalidade da técnica de janela deslizante nas redes X.25?,Controle de fluxo (permitir o envio de pacotes em lote para otimizar a velocidade).
+O protocolo X.25 roda originalmente sobre qual tipo de sinal e infraestrutura? (decoreba),Sinais analógicos de linhas telefônicas (envolvendo equipamentos DTE e DCE).
+Mentalize essa imagem,""
+O que é um circuito virtual em redes de computadores?,"É um caminho lógico pré-definido e orientado à conexão, no qual todos os pacotes seguem a mesma rota e chegam na mesma ordem."
+Qual a principal diferença no uso do meio físico entre a Comutação por Circuitos e a comutação por Circuito Virtual?,"Na comutação por circuitos o meio físico é 100% reservado (dedicado). No circuito virtual, o caminho é apenas lógico e o cabo físico é compartilhado (mais eficiente)."
+mentalize essa imagem:,""
+"O que significa dizer que uma rede utiliza ""multiplexação estatística"" (como no X.25 e Frame Relay)?","Significa que a banda da rede é alocada dinamicamente sob demanda, sendo usada apenas por quem tem dados para transmitir no momento."
+"Na prática, o que é o ""compartilhamento de portas"" nessas redes?",É a capacidade de estabelecer várias conexões lógicas (circuitos virtuais) utilizando uma única porta física.
+O protocolo Frame Relay implementa funções nativas de controle de fluxo e de correção de erros?,"Não. Ele delega o tratamento de perdas e retransmissões para as camadas superiores, visando maior velocidade."
+Qual protocolo de redes WAN surgiu como uma evolução direta (mais rápida e enxuta) do protocolo X.25?,Frame Relay.
+"Comparado ao seu antecessor (X.25), qual é a principal vantagem do Frame Relay em termos de desempenho prático?",Proporcionar uma maior taxa de transmissão (mais velocidade).
+mentalize essa imagem,""
+O que é um Permanent Virtual Circuit (PVC)?,É um circuito virtual configurado manualmente pelo administrador da rede.
+O que é um Switched Virtual Circuit (SVC)?,"É um circuito virtual criado automaticamente pela rede sob demanda, sem intervenção manual."
+O protocolo PPP restringe o tipo de dado que trafega sobre ele a um único protocolo de rede?,"Não, ele possui suporte a diversos protocolos de camadas superiores."
+Para qual tipo de topologia de comunicação o protocolo PPP possui características específicas?,Comunicação Ponto a Ponto.
+Em qual tipo de rede o protocolo PPP é utilizado?,Redes WAN.
+O protocolo PPP possui controle de fluxo?,"Não, o PPP não possui controle de fluxo."
+O protocolo PPP possui mecanismo de detecção/controle de erros?,"Sim, utilizando FCS/CRC."
+O protocolo PPP realiza correção robusta de erros como o X.25?,"Não, ele apenas detecta erros"
+"Quais são as duas variações clássicas que provam que o PPP pode operar sobre diversos tipos de enlaces? (decoreba, só leia)",PPPoE (PPP over Ethernet) e PPPoA (PPP over ATM).
+Em qual camada do modelo de referência OSI o protocolo PPP (Point-to-Point Protocol) opera?,Camada de Enlace (Camada 2).
+"Qual importante característica do protocolo PPP garante que apenas usuários autorizados estabeleçam um link de comunicação, geralmente utilizando os protocolos PAP ou CHAP?",Permite a utilização de autenticação.
+O que é controle de fluxo em redes?,É o mecanismo que evita que um dispositivo envie dados rápido demais para o outro.
+"No protocolo Token Ring (802.5), qual é a topologia física (o arranjo físico dos cabos e equipamentos)?",Estrela.
+"No protocolo Token Ring (802.5), qual é a topologia lógica (a forma como a informação realmente trafega na rede)?",Anel.
+Qual é a função do MAU (Multistation Access Unit) na rede?,Atuar como nó concentrador (equipamento central) formando um arranjo físico em estrela.
+"Na rede Token Ring, o equipamento MAU é o responsável por controlar a passagem do token?","Não. O controle lógico do token é feito pelas próprias estações (placas de rede), o MAU atua apenas na ligação física."
+Qual é o mecanismo de controle de acesso ao meio nas redes Token Ring?,Transferência de um TOKEN entre os nós (modelo determinístico).
+O que significa dizer que o Token Ring é um protocolo determinístico?,Significa que apenas o dispositivo que possui o TOKEN pode transmitir dados naquele instante.
+Em quais abrangências de rede a tecnologia FDDI é utilizada?,Em redes LAN e com certa aplicação em redes MAN.
+Como é o arranjo físico característico de uma rede FDDI?,Consiste na formação de dois anéis (primário e secundário).
+Como é o fluxo de dados nos anéis de uma rede FDDI em condições normais?,"O fluxo ocorre nos dois sentidos (bidirecional), embora cada anel possui um sentido próprio de transmissão."
+Por que motivo a tecnologia FDDI é considerada tolerante a falhas?,Porque utiliza um anel alternativo para manter a comunicação em caso de falha num enlace ou dispositivo.
+Qual é o mecanismo de acesso ao meio utilizado na tecnologia FDDI?,Transferência de TOKEN entre os dispositivos (conceito igual ao Token Ring).
+Com que taxa de transmissão de dados opera o padrão FDDI?,100 Mbps.
+Qual é o meio físico de transmissão utilizado por padrão na tecnologia FDDI?,Fibras óticas.
+"Na estrutura de provedores de acesso, o ISP e a operadora são obrigatoriamente empresas diferentes?","Não, em alguns casos o ISP e a operadora são um mesmo ente."
+O que é o núcleo da rede (Core/Backbone)?,É a malha global de roteadores e switches de alta capacidade interconectados que formam a rodovia expressa da internet.
+Qual é a função principal do núcleo da rede?,Comutar (encaminhar) e rotear grandes volumes de dados em altíssima velocidade entre os provedores.
+O que é a Operadora (Telecom/Carrier) no contexto de redes de acesso?,"É a empresa dona da infraestrutura física (cabos, postes, antenas) que fornece o meio de transporte (link físico) do usuário até a central."
+Qual é a função do ISP (Provedor de Acesso) na conexão à internet?,"É a empresa que fornece o acesso lógico, entregando um endereço IP e autenticando a conexão para a entrada no núcleo da rede."
+O que representa a Borda (Rede de Acesso) na arquitetura da internet?,"É a infraestrutura periférica que conecta os sistemas finais (usuários) até o primeiro roteador do provedor (a ""estradinha"" que chega na casa do usuário)."
+O que significa a sigla DSL? (só ler),Digital Subscriber Line (Linha de Assinante Digital).
+Qual infraestrutura física a tecnologia DSL utiliza para entregar internet de banda larga?,O fio de cobre comum do telefone fixo (cabo de par trançado).
+"Na internet discada raiz, por que não era possível usar a internet e o telefone ao mesmo tempo?",Porque o sinal da internet ocupava a mesma frequência da voz na linha telefônica.
+Qual foi a grande inovação do DSL em relação à internet discada?,Permitir a transmissão de banda larga no mesmo fio de telefone sem ocupar a linha de voz.
+O que representa o acrônimo xDSL? (só leia),É uma forma genérica de representar a família de serviços DSL (Digital Subscriber Lines).
+Qual é a principal característica dos serviços xDSL?,Fornecer acesso à Internet aos clientes com alta velocidade e grande largura de banda.
+Qual é o principal protocolo utilizado para comunicação entre o terminal do cliente e a central de distribuição nas redes xDSL?,PPPoE.
+Qual a principal aplicação do modelo de acesso à Internet via Satélite?,Ambientes remotos sem infraestrutura cabeada adequada.
+O que é a arquitetura de rede HFC (Cable Modem)?,"É uma rede híbrida que utiliza Fibra Óptica no núcleo (backbone) e Cabo Coaxial na ponta (acesso do usuário), reaproveitando a infraestrutura de TV por assinatura."
+Quais são as 4 principais motivações para a implementação de VLANs (802.1q)?,"Organização da rede, segmentação de contextos, facilidade na identificação de problemas e ausência (isolamento) de amplos domínios de BROADCAST."
+"Na virtualização de rede, qual tipo ocorre dentro de uma única máquina física (host) usando hypervisor e vSwitch?",Virtualização de Rede INTERNA.
+Dividir uma rede local física (LAN) em várias redes lógicas/virtuais (como VLANs) é característica de qual virtualização?,Virtualização de Rede EXTERNA
+O que as VLANs isolam na rede para melhorar a eficiência?,Domínios de broadcast
+"No padrão 802.1q, o que caracteriza a forma de endereçamento de VLAN Aberta?",Um único banco de dados de endereços MAC para todas as VLANs.
+"No padrão 802.1q, o que caracteriza a forma de endereçamento de VLAN Fechada?",Um banco de dados de endereços MAC exclusivo para cada VLAN.
+"No padrão 802.1q, o que caracteriza a forma de endereçamento de VLAN Mixada?","Pode aplicar tanto o modelo aberto quanto o fechado, a depender da necessidade da rede."
+Como permitir a comunicação entre usuários da mesma VLAN que estão conectados a switches (comutadores) diferentes?,Configurando as portas de interligação no modo TRUNK.
+Qual é a principal função de uma porta configurada em modo TRUNK?,Agregar o tráfego de todas as VLANs e encaminhá-lo para os switches vizinhos.
+"No quadro Ethernet 802.1Q, para que serve e qual o tamanho do campo DA?",Destination Address (Endereço de Destino). Armazena o endereço MAC de quem vai receber o quadro. Tem 6 bytes.
+"No quadro Ethernet 802.1Q, para que serve e qual o tamanho do campo SA?",Source Address (Endereço de Origem). Armazena o endereço MAC do equipamento que enviou o quadro. Tem 6 bytes.
+"No quadro Ethernet, qual a utilidade do campo Tag de 4 bytes?",É a marcação IEEE 802.1Q. Serve para identificar a qual VLAN o quadro pertence e definir a prioridade de tráfego (QoS).
+O que o campo Type/Length (2 bytes) indica em um quadro Ethernet?,"Indica o protocolo da camada superior (ex: IPv4, ARP) que está embutido nos dados ou informa o tamanho do quadro."
+"Em um quadro Ethernet, qual é a função e o limite de tamanho do campo Data?",Serve para carregar o payload (os dados do usuário/camadas superiores). Seu tamanho máximo padrão cobrado em prova é de 1500 bytes (MTU).
+Para que serve o campo FCS (4 bytes) no final do quadro Ethernet?,Frame Check Sequence. Faz a checagem de erros (geralmente via CRC) para garantir que o quadro não foi corrompido durante a transmissão.
+Macete de prova: Onde a Tag de VLAN (802.1Q) é inserida no quadro Ethernet original?,"Ela é ""espremida"" logo após os endereços MAC de origem (SA) e antes do campo Type/Length."
+"No detalhamento da Tag 802.1Q, qual a função e o tamanho do campo TPID?",Tem 16 bits. É o Identificador de Protocolo da Tag (valor padrão 0x8100). Ele avisa pro switch que aquele quadro é tagueado (possui marcação de VLAN).
+O que significa a sigla TCI dentro da Tag 802.1Q e quais campos ela abraça?,"Tag Control Information (Informação de Controle da Tag). Tem 16 bits no total e é a junção dos campos Priority (3 bits), CFI (1 bit) e VID (12 bits)."
+Qual a função e o tamanho do campo Priority (802.1p) na tag de VLAN?,"Tem 3 bits. Serve para QoS (Qualidade de Serviço), definindo o nível de prioridade do quadro de 0 a 7 (macete: dar prioridade pra voz e vídeo)."
+Para que serve o campo CFI (1 bit) na tag 802.1Q?,Canonical Format Indicator. Historicamente usado para garantir compatibilidade entre redes Ethernet e Token Ring. Macete de prova: as bancas podem chamar esse bit de DEI (Drop Eligible Indicator) em questões mais modernas.
+Qual o tamanho do campo VID na tag 802.1Q e qual o limite máximo de VLANs que ele permite criar?,"Tem 12 bits. É o Identificador da VLAN. Com 12 bits (2 elevado a 12), ele permite criar exatamente 4096 VLANs (numeradas de 0 a 4095). Decore esse número!"
+Qual é o padrão IEEE responsável por definir as VLANs e como ele faz isso?,IEEE 802.1Q. Ele cria as redes virtuais inserindo uma tag (etiqueta) de 4 bytes no cabeçalho do quadro Ethernet para identificar a qual rede lógica o tráfego pertence
+O que é o protocolo TRILL (Transparent Interconnection of Lots of Links)?,"É um protocolo que aplica técnicas de roteamento (IS-IS) na camada de enlace (L2), encapsulando quadros Ethernet com um cabeçalho que inclui contagem de saltos (TTL)."
+Qual a principal função do protocolo IEEE 802.1p?,Fornecer critérios de Qualidade de Serviço (QoS) na camada de enlace.
+O padrão 802.1p adiciona um cabeçalho próprio e independente ao quadro Ethernet?,"Não. O 802.1p não tem cabeçalho próprio, ele ""pega carona"" e utiliza 3 bits (campo PCP) que ficam inseridos exclusivamente dentro da etiqueta (tag) do padrão 802.1Q."
+É possível utilizar a priorização do 802.1p sem aplicar a estrutura de encapsulamento do 802.1Q?,"Não. A estrutura do 802.1Q é obrigatória. Se a infraestrutura não usa VLANs distintas, o switch insere a tag com ID 0 (VLAN nula) apenas para abrir espaço e utilizar os bits de prioridade."
+Qual é o principal objetivo do protocolo 802.1p?,Melhorar o suporte a tráfegos com tempos críticos.
+Quantos bits o protocolo 802.1p utiliza para priorização e quantos níveis isso estabelece?,"Utiliza 3 bits, estabelecendo 8 possíveis níveis de prioridade (de 0 a 7)."
+O protocolo 802.1p garante ou implementa a reserva de banda na rede?,"NÃO! Ele não implementa reserva de banda, mas tão somente (exclusivamente) a priorização de tráfego."
+O que é uma rede Overlay (rede sobreposta)?,"É uma rede lógica (virtual) construída por cima de uma rede física já existente, utilizando software e tunelamento para criar uma camada de abstração."
+Qual é o exemplo mais clássico de rede Overlay que despenca em provas de Analista de Sistemas?,"A VPN (Virtual Private Network), que cria um túnel virtual e criptografado pegando carona na infraestrutura da internet pública."
+Qual a relação prática entre os termos Overlay e VXLAN?,"Overlay é o conceito teórico (a arquitetura de criar uma rede virtual sobre a física), enquanto o VXLAN é a ferramenta ou protocolo prático que implementa essa teoria no mundo real"
+Qual é o principal objetivo e ambiente de uso da VPN como rede Overlay?,"Criar um túnel seguro e criptografado para garantir privacidade e acesso remoto, geralmente utilizando a internet pública como base física."
+Qual é o principal objetivo e ambiente de uso do VXLAN como rede Overlay?,"Prover alta escalabilidade para grandes Data Centers, encapsulando quadros L2 em pacotes UDP (L4) para ultrapassar o limite das VLANs e criar até 16 milhões de redes virtuais isoladas."
+Qual é o tamanho e a capacidade do Identificador de Rede VXLAN (VNI)?,"O VNI possui 24 bits, o que permite criar até 16 milhões de segmentos de rede lógicos diferentes."
+O que fazem os VTEPs (Pontos de Túnel VXLAN) na rede?,"Eles são as pontas do túnel, responsáveis diretamente por encapsular e desencapsular os quadros Ethernet em pacotes UDP para o envio pela rede."
+Qual é a principal vantagem do VXLAN em relação às VLANs tradicionais?,"Oferecer altíssima escalabilidade e flexibilidade, sendo a tecnologia ideal para Data Centers de grande escala e ambientes com múltiplos locatários (multitenancy)."
+O protocolo VXLAN encapsula os dados originais de qual camada do modelo OSI?,Camada 2 (Quadros Ethernet).
+"No encapsulamento VXLAN, os quadros Ethernet (Camada 2) são colocados dentro de qual tipo de pacote?",Pacotes UDP (Camada 4).
+Por que o VXLAN encapsula os quadros Ethernet (Camada 2) dentro de pacotes UDP (Camada 4)?,Para permitir que esses quadros viajem e sejam roteados através de uma rede IP (Camada 3).
+Mentalize essa imagem,""
+O que é o BSS (Basic Service Set) em redes sem fio?,"É a célula básica da rede Wi-Fi, formada por apenas um Ponto de Acesso (AP) e os aparelhos conectados diretamente a ele (ex: o roteador da sua sala)."
+O que é o ESS (Extended Service Set) em redes sem fio?,"É a união de vários BSSs interconectados (vários roteadores/APs), criando uma rede gigante onde o usuário pode andar sem a conexão cair (ex: o Wi-Fi espalhado pelo prédio inteiro do TRT)."
+Qual a diferença entre sobreposição de canais e interferência em redes Wi-Fi?,"A sobreposição é o fato físico (canais vizinhos dividindo a mesma faixa de frequência), e a interferência é a consequência negativa gerada por ela (colisão de dados, ruído e lentidão)."
+"Em redes sem fio, os canais de transmissão de informação se sobrepõem de que forma?",Eles se sobrepõem parcialmente.
+Qual é a distância mínima exigida entre canais para que seja considerado que não há sobreposição?,Pelo menos 4 canais.
+"Como o autor Kurose define uma ""Selva de Wi-fis""?",Várias redes que se sobrepõem em um mesmo ambiente utilizando o mesmo padrão.
+Como é possível diminuir a interferência entre várias redes no mesmo ambiente (Selva de Wi-fis)?,Fazendo a alocação de cada uma delas em subfaixas (canais) diferentes.
+"Na prática, qual é a faixa exata de operação dos padrões definidos para a banda de 2,4 GHz?","De 2,4 GHz a 2,485 GHz."
+"Na prática, qual é a faixa exata de operação dos padrões definidos para a banda de 5 GHz?","De 5,0 GHz a 5,8 GHz."
+Mentalize a imagem,"Uma outra forma de enxergar a distribuição dos canais é pelo diagrama de frequência abaixo. Vejam que na imagem representa muito bem, em linha mais escura, a marcação dos canais 1, 6 e 11, demonstrando que não há sobreposição entre eles"
+Qual a principal característica prática da modulação OFDM nas redes sem fio modernas?,"Ela otimiza a rede permitindo que os sinais se sobreponham no canal, mas sem gerar interferência entre si."
+"Qual a principal característica da tecnologia MIMO (Multiple In, Multiple Out) nas redes sem fio?",A utilização de múltiplas antenas no transmissor e no receptor para trafegar fluxos distintos de dados por caminhos diferentes de forma simultânea.
+O que é e como funciona o Domínio de Colisão?,"É o segmento de rede onde apenas um dispositivo pode transmitir por vez (a banda é compartilhada). Se dois tentarem falar ao mesmo tempo, dá colisão. Atua até a camada 2 do modelo OSI."
+Como se define o Domínio de Broadcast na prática?,"É o domínio lógico que identifica todos os dispositivos da mesma rede (forma um grupo de domínios de colisão). Nele, a comunicação rola direto, sem precisar de roteamento."
+"Como o equipamento HUB (Concentrador) lida com domínios de colisão, domínios de broadcast e modo de transmissão na rede?","Ele coloca todos os dispositivos conectados no MESMO domínio de colisão e no MESMO domínio de broadcast, operando apenas em modo Half-Duplex."
+O que acontece com os pacotes de dados quando chegam em uma porta de um HUB (Concentrador)?,"O HUB simplesmente replica e repassa os pacotes para TODAS as suas outras portas ativas, fazendo com que a informação chegue a todos os outros dispositivos conectados."
+Qual a principal característica de um HUB ATIVO em uma rede de computadores?,"Ele atua regenerando o sinal elétrico (restaurando amplitude, forma e sincronismo) antes de repassá-lo para as demais portas."
+Como funciona um HUB PASSIVO no repasse de dados?,"Ele não trata nem amplifica o sinal, atua apenas como um multiplicador físico de conexões, simplesmente replicando o sinal que entra para as portas de saída."
+Qual a função e a característica física fundamental de um equipamento REPETIDOR (Repeater) de rede?,"Ele serve para estender o alcance máximo da rede regenerando e retemporizando o sinal, possuindo fisicamente apenas duas portas (interligando um segmento a outro)."
+Como um Switch de camada 2 (sem VLAN) atua na divisão de domínios de colisão e de broadcast?,"Ele isola os domínios de colisão (criando um domínio exclusivo para cada porta), mas mantém todos os dispositivos em um ÚNICO domínio de broadcast."
+O que são Placas de Rede de acordo com a image_903b99.png?,São hardwares que permitem a comunicação dos equipamentos entre si através da rede.
+O que é a tabela CAM (Content Addressable Memory) de um switch?,É a tabela onde o switch armazena o mapeamento dos endereços físicos (MAC) dos dispositivos com as portas específicas em que eles estão conectados.
+Diferença entre comutação simétrica e assimétrica,Na simétrica as portas têm velocidades iguais; na assimétrica as velocidades são diferentes.
+Função do Buffer na comutação assimétrica,Armazenar o excesso de dados quando a porta de entrada é mais rápida que a de saída.
+O que causa a sobrecarga do buffer no Switch,Diferença de velocidade entre as portas (entrada rápida e saída lenta) por um tempo prolongado.
+Por que o Switch passa a funcionar como HUB em caso de sobrecarga,Para evitar o descarte de quadros (frames) por falta de espaço na memória.
+"Comportamento de ""HUB"" de um Switch na prática",O Switch realiza o flooding (encaminha o quadro para todas as portas) em vez de enviar apenas para o destino correto.
+Qual a função principal de uma Bridge (Ponte) em uma rede de computadores?,"Interconectar dois segmentos de rede e filtrar o tráfego com base no endereço MAC, reduzindo o domínio de colisão"
+Como a Bridge (Ponte) afeta o domínio de colisão de uma rede?,"Ela divide um domínio de colisão em dois ou mais, criando domínios menores e independentes para cada segmento"
+Em qual camada do modelo OSI operam os roteadores?,Camada 3 (Camada de Rede)
+Qual o tipo de endereçamento utilizado pelos roteadores para encaminhar pacotes?,Endereçamento lógico (IP)
+Como o roteador consegue filtrar o melhor caminho?,Através ta tabela de roteamento.
+O que é a Tabela de Roteamento e qual sua função principal?,É um banco de dados interno do roteador que mapeia os destinos de rede conhecidos e indica a melhor interface de saída (rota) para encaminhar cada pacote com base no endereço IP
+Qual a capacidade do roteador em relação a diferentes tecnologias de Camada 2 (Enlace)?,O roteador consegue interconectar enlaces com tecnologias diferentes (ex: Ethernet em uma porta e Token-Ring na outra)
+Qual a principal diferença entre a interconexão feita por um Roteador e por um Gateway?,"O Roteador interconecta redes na Camada 3 (Rede), enquanto o Gateway interconecta redes traduzindo protocolos na Camada 7 (Aplicação)"
+Por que o Gateway não é considerado um dispositivo genérico?,"Porque ele é construído especificamente para cada aplicação, como os gateways de voz"
+O Gateway apenas encaminha os dados ou ele altera a mensagem?,Ele trata e traduz os serviços da camada de aplicação para que plataformas diferentes se entendam
+Qual a principal motivação para a criação do modelo OSI ou o problema que ele resolve?,"A falta de padronização entre sistemas distintos, resolvendo o problema da incompatibilidade ao definir regras (protocolos) que permitem a comunicação entre diferentes sistemas computacionais."
+Serviços (Conceito OSI),"É o que cada camada faz, definindo os recursos que ela presta para a camada imediatamente superior."
+Interfaces (Conceito OSI),"É o meio de interação entre camadas, definindo como a camada superior acessa os serviços da inferior através de parâmetros e resultados."
+Protocolos (Conceito OSI),"É a implementação real (a mão na massa) que faz os serviços funcionarem, podendo ser uma implementação total ou parcial."
+O que acontece quando a comunicação horizontal (protocolo) falha por incompatibilidade de rede?,O Gateway entra em ação para realizar a tradução dos protocolos.
+"Na analogia de camadas, o que o Gateway faz para entender o conteúdo de uma mensagem?","Ele ""sobe"" as camadas verticalmente no modelo OSI até atingir o nível necessário para a tradução."
+A tradução de protocolos feita pelo Gateway ocorre em qual sentido da comunicação?,Sentido horizontal (entre sistemas finais de redes diferentes).
+Qual a responsabilidade da Camada Física?,"Definir as interfaces elétricas, ópticas e mecânicas para a transmissão de bits brutos pelo meio físico."
+O que é comutação na camada de Enlace?,É a capacidade de um equipamento receber a informação em uma porta e repassá-la a uma ou várias portas do mesmo dispositivo.
+Qual a principal responsabilidade da Camada de Enlace?,"Prover um meio confiável de transmissão entre os dispositivos, detectando e corrigindo erros do meio físico."
+Por que dizemos que a Camada 3 permite a conexão de redes heterogêneas?,"Porque ela define um protocolo comum (IP) que ignora as diferenças físicas das tecnologias de rede (Ethernet, Wi-Fi, etc)."
+"Se uma questão fala em ""escolha da melhor rota"" ou ""roteamento"", de qual camada ela está tratando?",Camada de Rede (Camada 3)
+O que acontece se o tamanho de um pacote IP exceder o MTU (Maximum Transmission Unit) da rede?,O pacote deve ser fragmentado em pedaços menores que respeitem o limite do MTU ou será descartado (se a flag DF estiver ativa).
+Por que a fragmentação é considerada uma função da Camada 3 e não da Camada 2?,Porque é o protocolo IP que divide o conteúdo em datagramas menores e gerencia as informações de remontagem no cabeçalho.
+"No contexto de concursos, o que define que duas redes são ""heterogêneas""?","O uso de diferentes tecnologias de Camada 2 (Enlace) e Camada 1 (Física), como Ethernet e Wi-Fi."
+Qual a função da Camada 3 ao lidar com um computador no cabo e um celular no Wi-Fi na mesma casa?,Prover uma camada de endereçamento lógico (IP) comum que abstrai as diferenças físicas e de enlace.
+Para que a camada llc serve em relação aos quadros?,Responsável por controlar a checagem e a correção de erros dos quadros.
+Para que a camada llc serve em relação aos pacotes?,Responsável por realizar a sincronia dos pacotes recebidos da camada de rede.
+O que é a subcamada MAC (Media Access Control) e qual sua principal função?,"É a subcamada inferior da camada de enlace, responsável por controlar o acesso ao meio físico de rede (hardware"
+O que é o Endereçamento de Ponto a Ponto (Portas) na Camada de Transporte?,"É a entrega do dado para o processo (programa) certo dentro da máquina de destino usando as portas, enquanto a Camada de Rede (IP) só leva até o PC."
+O que faz a função de Segmentação e Reagrupamento? (Camada 4),"Pega os dados gigantes da aplicação e corta em pedaços (segmentos) para enviar e, no destino, organiza tudo de volta na ordem original."
+Como você explicaria o Controle de Fluxo de forma simples? (Camada 4),"É o mecanismo (via TCP) que impede um transmissor rápido de ""atropelar"" e sobrecarregar um receptor lento, mandando ele ir mais devagar.
+
+O Controle de Fluxo atua nas duas pontas da comunicação (cliente e servidor), mas de forma coordenada: cada um avisa ao outro seu limite atual de recepção. Assim, o transmissor respeita a velocidade do receptor — seja ele servidor ou cliente."
+Como você explicaria o funcionamento do Controle de Diálogo na Camada de Sessão?,"É o gerenciamento da conversa entre os aplicativos que determina quem fala e quando fala, podendo ser do tipo Simplex (um só fala), Half-Duplex (um de cada vez) ou Full-Duplex (os dois ao mesmo tempo)."
+O que são e qual a utilidade prática dos Pontos de Sincronização (Checkpoints) (Camada 5)?,"São marcações inseridas no fluxo de dados que servem para salvar o progresso da transmissão; se a rede cair, a comunicação é retomada a partir do último checkpoint salvo, sem precisar recomeçar do zero."
+O que faz a função de Gerenciamento de Atividades na Camada 5?,"Permite dividir uma transmissão longa em várias partes (atividades) independentes, possibilitando cancelar ou reiniciar uma parte específica sem afetar o restante do processo."
+"O que a Camada de Sessão (Camada 5) faz, em uma frase curta?",Gerencia e sincroniza o diálogo (a conversa) entre os aplicativos de origem e destino.
+"O que a Camada de Transporte (Camada 4) faz, em uma frase curta?",Garante a entrega confiável e o direcionamento dos dados para o processo (programa) correto através das portas.
+"O que a Camada de Apresentação (Camada 6) faz, em uma frase curta?",É responsável pela formatação e tradução dos dados em um formato comum e compreensível tanto para a origem quanto para o destino.
+Como funciona e para que serve o recurso de Compressão na Camada 6?,"Ela reduz o tamanho dos dados eliminando redundâncias, o que garante uma maior eficiência e velocidade na transmissão pela rede."
+Como funciona e para que serve o recurso de Criptografia na Camada de Apresentação?,"Ela codifica os dados na origem e decodifica no destino, garantindo uma maior segurança e confidencialidade das informações transmitidas."
+"O que a Camada de Aplicação (Camada 7) faz, em uma frase curta?","Fornece a interface direta para que os programas e aplicativos do usuário final acessem os serviços de rede (como HTTP, FTP e SMTP)."
+"Por que o TCP/IP ""abstrai"" a definição de serviços, interfaces e protocolos?","Porque ele foi desenhado focando nos protocolos práticos e não na separação teórica, misturando essas definições."
+O modelo TCP/IP é melhor caracterizado como o quê?,Como uma PILHA DE PROTOCOLOS TCP/IP.
+Como o modelo TCP/IP lida com o isolamento entre suas camadas?,Ele não respeita o isolamento entre camadas.
+mentalize essa imagem,""
+O que é MTU (Maximum Transmission Unit)?,É o tamanho máximo de dados que pode ser transmitido em um pacote/quadro sem precisar de fragmentação.
+Qual é o escopo de entrega da Camada de Rede (IP) em relação à Camada de Enlace?,"A Camada de Rede faz a entrega fim a fim (Host-to-Host/origem ao destino final), enquanto a de Enlace faz a entrega salto a salto (Hop-by-Hop/vizinhos adjacentes)."
+Por que a Camada de Transporte é considerada a única verdadeiramente fim a fim por autores como Tanenbaum?,"Porque ela realiza a comunicação processo a processo (Process-to-Process) usando portas, e os roteadores intermediários não processam suas informações."
+Qual é a característica do protocolo IP (IPv4/IPv6) quanto ao estabelecimento de conexão?,"Ele é um serviço não orientado à conexão, pois envia os pacotes diretamente para a rede sem negociação prévia."
+"O que significa dizer que o protocolo IP opera no modelo de ""Melhor Esforço"" (Best Effort)?","Significa que ele não garante a entrega dos pacotes, não faz ordenação e não recupera erros."
+Por que o IP é considerado um protocolo não confiável se os dados chegam corretos na maioria das vezes?,Porque ele não oferece nenhum mecanismo de checagem ou garantia de entrega; o controle de confiabilidade é delegado para a camada de transporte (TCP).
+De qual camada é a responsabilidade de garantir a entrega ordenada e confiável dos pacotes na rede?,"Da Camada de Transporte, especificamente através do protocolo TCP."
+Qual é o tamanho mínimo e máximo do cabeçalho de um pacote IPv4?,O tamanho mínimo é de 20 bytes e o máximo pode chegar a 60 bytes.
+O que faz o cabeçalho do IPv4 variar de tamanho entre 20 e 60 bytes?,A presença de campos opcionais de tamanho variável.
+"Qual é o tamanho, em bits, dos campos Version (Ver) e IHL no cabeçalho IPv4?",Cada um possui o tamanho de 4 bits.
+Qual é a função do campo Version (Ver) no cabeçalho IP e por que ele é o primeiro?,Ele informa a versão do protocolo (IPv4 ou IPv6) para que o roteador saiba como interpretar o resto do cabeçalho.
+O que o campo IHL (Internet Header Length) indica no cabeçalho IPv4?,Indica o tamanho do cabeçalho em palavras de 32 bits (4 bytes).
+Qual é o tamanho do campo TOS (Type of Service) no cabeçalho IPv4 e qual sua função principal?,"Ele tem 8 bits e serve para definir parâmetros de qualidade de serviço (QoS), como prioridade e velocidade do pacote."
+Como estão divididos os 8 bits do campo TOS atualmente?,Os 6 primeiros bits são usados pelo DSCP (Differentiated Services) e os 2 últimos pelo ECN (Explicit Congestion Notification).
+Para que servem os 6 bits do DSCP no campo TOS do IPv4?,Servem para classificar o tipo de serviço e aplicar técnicas de priorização de tráfego (Qualidade de Serviço).
+Qual é a função dos 2 bits do ECN no campo TOS do IPv4?,Servem para realizar o controle e a notificação explícita de congestionamento na rede ao longo do percurso.
+O que o campo Total Length define no cabeçalho IPv4?,"Define o tamanho total do datagrama IP, somando o cabeçalho mais os dados."
+Quais são os tamanhos mínimo e máximo que o campo Total Length pode assumir?,O tamanho mínimo é de 20 bytes e o máximo é de 65.535 bytes.
+Qual é a função do campo Identifier (16 bits) no cabeçalho do pacote IP?,Identificar quais fragmentos pertencem a um mesmo pacote original (todos os fragmentos de um mesmo pacote possuem o mesmo Identifier).
+"No cabeçalho IP, o que significa o bit DF (Don't Fragment) estar habilitado (1)?",Indica que o pacote NÃO pode ser fragmentado ao longo do percurso.
+O que acontece se um pacote com bit DF=1 precisar passar por um link com MTU menor que o tamanho do pacote?,O roteador descarta o pacote.
+"Quando um roteador descarta um pacote com DF=1 por conta do MTU, o que ele faz em seguida?",Envia uma notificação de erro ICMP para a origem.
+"No cabeçalho IP, qual é o tamanho do campo Flags e qual a função do seu primeiro bit?","O campo Flags tem 3 bits, e o primeiro bit é reservado (sem uso atual)."
+"No cabeçalho IP, qual é a função do bit MF (More Fragments) quando está habilitado (1)?",Indica que o pacote foi fragmentado e que ainda existem mais fragmentos a caminho para completar o pacote original.
+"No cabeçalho IP, o que significa o bit MF (More Fragments) estar desabilitado (0)?",Indica que o fragmento atual é o último fragmento do pacote ou que o pacote é único (não foi fragmentado).
+Para que serve o campo Fragment Offset no cabeçalho IP?,Indicar a posição exata de um fragmento na reconstrução do pacote original.
+Qual é a função principal do campo TTL (Time to Live) no cabeçalho IP?,Evitar que um pacote fique circulando eternamente (em loop) na rede.
+Qual é o tamanho em bits do campo TTL no cabeçalho IP?,8 bits (o que permite um valor máximo de 255).
+O que cada roteador faz com o valor do TTL ao receber um pacote?,Subtrai 1 unidade do valor do TTL.
+O que acontece com o pacote IP quando o valor do seu TTL chega a zero (0)?,O pacote é descartado pelo roteador.
+Qual é o tamanho em bits do campo Protocol no cabeçalho IP?,8 bits.
+Para que serve o campo Protocol no cabeçalho IP? (IPv4),Indicar qual protocolo da camada superior (camada de transporte) deve receber os dados do pacote.
+O campo Header Checksum garante a integridade dos dados (payload) do pacote IP?,"Não, ele garante a integridade APENAS do cabeçalho IP."
+Por que o valor do Header Checksum precisa ser recalculado a cada roteador (salto)?,"Porque o campo TTL é alterado em cada roteador, o que modifica o cabeçalho e obriga o recálculo."
+Para que serve o campo Header Checksum no cabeçalho IP?,Verificar a integridade do cabeçalho IP (detectar erros de transmissão).
+Para que serve o campo Header Checksum no cabeçalho IP?,Verificar a integridade do cabeçalho IP (detectar erros de transmissão).
+Qual é o tamanho em bits do campo de endereço de origem (Source Address) no cabeçalho IPv4?,32 bits.
+Qual é o tamanho em bits do campo de endereço de destino (Destination Address) no cabeçalho IPv4?,32 bits.
+O que os campos Source e Destination Address armazenam no cabeçalho IPv4?,Os endereços IP de origem e de destino dos endpoints (nós finais) da comunicação.
+O que os bits com valor 1 em uma máscara de rede indicam?,A parcela do endereço IP que corresponde à identificação da Rede.
+O que os bits com valor 0 em uma máscara de rede indicam?,A parcela do endereço IP que corresponde à identificação do Host.
+"Em uma rede IPv4, quais são os dois endereços reservados em cada bloco que não podem ser atribuídos a hosts?",O primeiro endereço (endereço de Rede) e o último endereço (endereço de Broadcast).
+"Se uma sub-rede possui 8 bits disponíveis para hosts, qual é o total de endereços possíveis e qual a quantidade de hosts efetivos (utilizáveis)?",256 endereços possíveis (2^8) e 254 hosts efetivos (descontando a ID de rede e o broadcast).
+Qual é o objetivo principal de criar sub-redes (subnetting) a partir de uma classe padrão?,Evitar o desperdício de endereços IP e diminuir o tamanho dos domínios de broadcast.
+De onde são retirados os bits para a criação de sub-redes?,"São pegos ""emprestados"" da parcela que originalmente pertencia aos hosts."
+Em qual sentido (direção) os bits de host são pegos emprestados para criar sub-redes?,Sempre da esquerda para a direita.
+Como varia a criação das sub-redes a partir do momento em que os bits são reservados?,As sub-redes são sequenciais e variam de acordo com o incremento de uma unidade na parcela reservada para a subrede
+O que significa a sigla VLSM e qual é o seu principal objetivo?,Variable Length Subnet Mask (Máscara de Rede de Tamanho Variável); seu objetivo é criar sub-redes de tamanhos diferentes para evitar o desperdício de IPs.
+"Para alojar 62 hosts utilizáveis, qual deve ser a potência de base 2 imediatamente superior escolhida para o cálculo do bloco?",64 (que corresponde a 2^6).
+"Se uma sub-rede necessita de 6 bits para a parcela de host, qual será a sua máscara de rede em notação CIDR?",/26 (pois 32 bits totais - 6 bits de host = 26 bits de rede).
+Qual é o principal problema de mapear cada sub-rede individualmente em tabelas de roteamento de grande escala?,"Pode gerar um volume muito grande de dados, causando sobrecarga e o estouro da capacidade máxima da tabela de roteamento."
+O que é o processo de Supernetting (ou agregação/resumo de rotas)?,É o ato de agrupar várias sub-redes menores e sequenciais em um único endereço de rede maior (Supernet) na tabela de roteamento.
+Qual é o objetivo principal do Supernetting?,"Reduzir o tamanho das tabelas de roteamento, economizando memória e processamento dos roteadores."
+Qual é a máscara CIDR ideal para interligar dois roteadores (link ponto a ponto) sem desperdiçar IPs e quantos IPs úteis ela fornece?,"Máscara /30, fornecendo exatamente 2 endereços IPs úteis."
+Qual é a principal diferença dos endereços IP públicos em relação aos privados?,"Os públicos são visíveis, roteáveis e acessíveis por toda a Internet."
+Dispositivos em redes locais diferentes podem utilizar o mesmo endereço IP privado?,"Sim, vários dispositivos em redes locais distintas podem repetir o mesmo IP privado, pois não há comunicação direta entre eles pela rede pública."
+Qual camada é responsável pela fragmentação de pacotes e por que ela é necessária?,Camada de rede. É necessária quando o tamanho do pacote é superior ao que o enlace ou a rede conseguem suportar.
+"Quando um pacote IP é fragmentado, o que acontece com os cabeçalhos dos novos pedaços?",Para cada fragmento é gerado um novo cabeçalho IP.
+Qual é o objetivo principal das tecnologias NAT e PAT?,Mapear endereços privados em endereços públicos para mitigar o esgotamento dos IPs IPv4.
+Qual é o princípio básico de funcionamento do NAT?,Converter um endereço IP em outro endereço IP.
+É obrigatório que o NAT converta apenas endereços privados em públicos (ou vice-versa)?,"Não, o NAT realiza tão somente a conversão de um endereço em outro, sem essa obrigatoriedade."
+Para que serve a tabela NAT?,"Para registrar o mapeamento entre IPs/portas privados e públicos, garantindo que a resposta da internet volte para o dispositivo correto da rede interna."
+O procedimento de conversão de endereços (NAT) implica em qual modificação no pacote?,Alteração do cabeçalho IP do pacote para o devido encaminhamento.
+Em qual tabela o equipamento que realiza o NAT armazena as informações de mapeamento de endereços?,Na tabela NAT (e NÃO na tabela de roteamento).
+Como o servidor de NAT sabe para qual IP privado da rede interna deve encaminhar o pacote de resposta?,Baseado nas informações armazenadas na sua própria tabela NAT de mapeamento.
+"Na prática, qual modo do NAT é o mais utilizado para permitir que toda uma rede interna acesse a internet simultaneamente usando um só IP público?","O PAT (Port Address Translation), também conhecido como NAT Overload."
+Por que o PAT é considerado uma evolução do NAT Dinâmico puro?,"Porque o NAT Dinâmico puro exige um IP público para cada usuário simultâneo, enquanto o PAT usa portas para permitir múltiplos usuários no mesmo IP."
+Como funciona o mapeamento do NAT Estático?,"É um mapeamento fixo de um endereço interno para um endereço externo, conhecido como 1 para 1 (1:1)."
+Quando o NAT Estático é extremamente utilizado?,Quando um host interno necessita de um endereço fixo na rede externa para um uso específico.
+Como funciona o mapeamento do NAT Dinâmico?,Os endereços internos são mapeados entre diferentes endereços externos (ou a um único) apenas quando há necessidade de acesso à rede externa.
+Como o PAT (ou NAPT) mapeia múltiplos hosts internos que compartilham um único IP público?,Mapeando cada host interno a uma porta específica própria (atrelada ao IP de origem).
+Qual é a proporção de mapeamento usada no PAT / NAT Overload?,Mapeamento de N para 1 ou N para M (onde N é maior que M).
+O que o servidor PAT consulta para saber a qual host interno deve encaminhar o pacote de resposta?,Sua tabela de portas.
+O que reflete a utilização do NAT Reverso?,"O fluxo contrário ao esperado, ou seja, acessos externos (da internet) direcionados à rede interna."
+Qual é uma das grandes utilidades práticas do NAT Reverso em ambiente corporativo?,Realizar o balanceamento de carga e fornecer redundância entre diversos servidores internos.
+Qual algoritmo de distribuição de carga é geralmente utilizado junto com o NAT Reverso?,O algoritmo Round-Robin (distribuição cíclica/rotativa).
+Como o NAT Reverso garante a redundância do serviço se um dos servidores internos cair?,O serviço não é interrompido porque os demais servidores internos continuam respondendo às requisições mapeadas.
+"Além de poupar IPs, qual é o benefício de segurança gerado pelo NAT?",Ele funciona como mecanismo de segurança complementar ao ocultar a topologia interna (IPs privados) da rede do mundo externo.
+O protocolo IPv6 utiliza endereços de quantos bits?,128 bits.
+Qual é o formato de representação escrita dos endereços IPv6?,Formato hexadecimal (dividido em 8 grupos de 4 dígitos).
+"No IPv6, quais zeros podem ser livremente suprimidos para reduzir o tamanho do endereço?",Os zeros à esquerda de qualquer bloco.
+Quantas vezes a substituição de blocos de zeros por dois-pontos duplos (::) pode ocorrer em um único endereço IPv6?,Apenas uma vez.
+mentalize essa imagem,""
+O que é e como funciona a Auto Configuração (plug-and-play) no IPv6?,"É a capacidade que permite aos hosts configurarem automaticamente seus parâmetros de rede, sem depender de um servidor DHCP."
+O que são e qual a função das interfaces de LINK-LOCAL no IPv6?,"São interfaces configuradas automaticamente que provêm o mínimo de comunicação necessária dentro da rede local.São endereços IPv6 válidos apenas no enlace (rede local). Servem para permitir a comunicação entre dispositivos da mesma rede, sem serem roteados para outras redes."
+Para que serve o prefixo padrão FF00::/8 no IPv6?,Ele é o prefixo utilizado exclusivamente para estruturar os endereços de Multicast.
+O que é e como funciona o endereço de Multicast no IPv6?,"É um endereço usado para enviar pacotes de um host para múltiplos destinos simultaneamente (um para muitos), identificável pelo prefixo FF00::/8."
+Qual o prefixo obrigatório que identifica um endereço IPv6 do tipo Link-Local?,FE80::/10
+"Os endereços Link-Local são roteáveis, ou seja, eles conseguem passar pelos roteadores para a Internet?","Não, eles não são roteáveis e ficam presos ao link local (mesmo switch)."
+Qual a principal função do endereço Link-Local quando um dispositivo acaba de se conectar na rede?,Permitir que o dispositivo se comunique na rede local para descobrir o roteador e configurar seu IP global.
+Qual o correspondente tecnológico (gambiarra de falha) do Link-Local no mundo IPv4?,Endereço APIPA (169.254.X.X)
+Qual tipo de endereço IPv6 realmente substitui os IPs privados (como o 192.168.X.X) do IPv4?,ULA (Unique Local Address - FD00::/7)
+Como o endereço Link-Local é gerado no dispositivo?,"Automaticamente pela própria placa de rede (autoconfiguração), sem precisar de servidor DHCP."
+Qual o formato do Endereço Não Especificado no IPv6 e qual seu equivalente no IPv4?,::/128 (ou ::0) e equivale ao 0.0.0.0 do IPv4
+Em qual situação um host utiliza o Endereço Não Especificado (::) como endereço de Origem?,"Durante a inicialização da interface, antes de ter um endereço exclusivo determinado."
+O Endereço Não Especificado (::) pode ser utilizado como endereço de Destino de um pacote IPv6?,"Não, ele nunca deve ser utilizado como endereço de destino."
+Qual o tipo de endereço IPv6 que equivale ao IP público do IPv4 e permite navegação na Internet?,GUA (Global Unicast Address)
+Qual a diferença de prefixo entre o endereço Link-Local e o Unicast Global (GUA)?,"O Link-Local usa sempre o prefixo padrão FE80::/10, enquanto o GUA usa o prefixo público da respectiva rede fornecido pelo Gateway/Roteador."
+Qual o tamanho total de um endereço IPv6 em bits e em octetos?,"128 bits, o que equivale a 16 octetos."
+Quem fornece o prefixo de rede para o host configurar seu endereço Unicast Global (GUA) de forma automática?,O roteador/gateway da rede (através do protocolo SLAAC).
+Qual o formato do Endereço Loopback no IPv6 e qual seu equivalente no IPv4?,::1/128 (ou ::1) e equivale ao 127.0.0.1 do IPv4
+Para que serve o endereço Loopback (::1) no IPv6?,Para referenciar a própria máquina em testes internos da pilha de protocolos.
+O que um roteador deve fazer caso receba um pacote com o endereço Loopback (::1) como destino?,"Deve descartar (dropar) o pacote imediatamente, pois ele nunca pode ser roteado para fora da máquina."
+Qual o formato padrão de um Endereço IPv4 Mapeado em IPv6 utilizado em técnicas de transição?,::FFFF:w.x.y.z (onde w.x.y.z é o endereço IPv4 original)
+Qual o prefixo IPv6 padrão e recomendado para algoritmos de mapeamento de endereços IPv4 em IPv6 (como o NAT64)?,64:ff9b::/96
+Para que servem os endereços IPv4 mapeados em IPv6?,Para permitir que nós que rodam apenas IPv6 consigam se comunicar e acessar redes que ainda usam IPv4.
+Qual técnica de transição permite que computadores que operam somente em IPv6 acessem serviços na Internet IPv4?,"NAT64. Ele traduz pacotes entre IPv6 e IPv4, permitindo que hosts IPv6 se comuniquem com servidores IPv4."
+Qual é a função das tecnologias de transição 6to4 e Teredo no IPv6?,São técnicas de Tunelamento que encapsulam os pacotes IPv6 dentro de pacotes IPv4 para trafegar em redes que só suportam IPv4.
+O que é a técnica de transição de Pilha Dupla (Dual Stack) no IPv6?,É a implementação onde os nós da rede rodam os dois protocolos (IPv4 e IPv6) simultaneamente na mesma interface.
+O que é a técnica de transição por Tunelamento no IPv6?,É o encapsulamento de pacotes IPv6 dentro de pacotes IPv4 para que eles trafeguem por uma infraestrutura que só suporta IPv4.
+O que é a técnica de transição por Tradução (como o NAT64)?,"É a conversão direta dos cabeçalhos dos pacotes de uma tecnologia para outra, permitindo que uma máquina puramente IPv4 converse com outra puramente IPv6."
+Qual a função específica das tecnologias 6to4 e Teredo?,"São técnicas de Tunelamento (v6 dentro de v4) usadas quando as duas pontas são IPv6, mas a estrada no meio é apenas IPv4."
+Qual a função específica da tecnologia NAT64?,É uma técnica de Tradução usada quando as pontas falam línguas diferentes (uma máquina é apenas IPv4 e a outra é apenas IPv6).✅ Host IPv6 → Recurso IPv4
+Qual é o tamanho do cabeçalho base do IPv6 e sua principal diferença de tamanho em relação ao IPv4?,"O cabeçalho do IPv6 tem tamanho fixo de 40 bytes, enquanto o do IPv4 é variável (de 20 a 60 bytes)."
+Por que o cabeçalho do IPv6 é considerado mais simples que o do IPv4?,Porque ele possui uma quantidade menor de campos e tem tamanho fixo.
+Por que o cabeçalho do IPv6 é considerado modular?,Porque ele permite a utilização de cabeçalhos de extensão através de ponteiros para prover outros serviços.
+O cabeçalho do IPv6 possui tamanho variável?,"Não, o cabeçalho base do IPv6 tem tamanho sempre fixo de 40 bytes."
+Qual é a vantagem do cabeçalho IPv6 ter um tamanho fixo?,"Permite uma maior eficiência no processamento dos pacotes, aumentando a taxa de comutação."
+Qual é o tamanho em bits do campo Versão no cabeçalho IPv6 e o que ele indica?,Possui 4 bits e indica a versão 6 do protocolo.
+Qual é o tamanho em bits do campo Classe de Tráfego no cabeçalho IPv6?,Possui 8 bits.
+Qual campo do IPv4 possui função similar ao campo Classe de Tráfego do IPv6?,O campo ToS (Type of Service).
+Para que serve o campo Classe de Tráfego (Traffic Class) no cabeçalho IPv6?,Serve para a classificação e priorização de tráfego (QoS/Qualidade de Serviço).
+Qual é o tamanho em bits do campo Identificação de Fluxo (Flow Label) no IPv6?,Possui 20 bits.
+Para que serve o campo Identificação de Fluxo (Flow Label) no IPv6?,"Serve para etiquetar pacotes de uma mesma comunicação, permitindo que os roteadores os processem mais rápido sem reanalisar o cabeçalho."
+O campo Identificação de Fluxo (Flow Label) existe no protocolo IPv4?,"Não, ele é um campo exclusivo do cabeçalho IPv6."
+Qual é o impacto do campo Identificação de Fluxo (Flow Label) na qualidade de serviço (QoS)?,"Ele melhora o QoS ao reduzir o atraso (delay), garantindo que pacotes do mesmo fluxo sigam o mesmo caminho rapidamente."
+O que é contabilizado no campo Payload Length do IPv6?,Apenas o tamanho dos dados (carga útil) e os cabeçalhos de extensão; o cabeçalho base de 40 bytes fica fora.
+Qual é a diferença entre o cálculo de tamanho do pacote no IPv4 e no IPv6?,"O IPv4 calcula o tamanho total (cabeçalho + dados), enquanto o IPv6 calcula apenas o payload (cabeçalhos de extensão + dados), excluindo o cabeçalho base."
+Os cabeçalhos de extensão do IPv6 entram na conta de qual campo?,Entram na conta do campo Payload Length (Tamanho do campo de dados).
+Como o campo Próximo Cabeçalho (Next Header) se relaciona com o Payload Length?,Ele aponta para os cabeçalhos de extensão que estão guardados dentro do payload e que são contabilizados no Payload Length.
+"Caso não existam cabeçalhos de extensão no pacote IPv6, o que o campo Próximo Cabeçalho indicará?",Indicará diretamente o protocolo da camada superior (como TCP ou UDP).
+Qual é a função do campo Próximo Cabeçalho (Next Header) no cabeçalho base do IPv6?,Ele serve como um ponteiro para indicar se o próximo bloco de informações é um cabeçalho de extensão ou se já é o protocolo da camada superior (como TCP ou UDP).
+Qual campo do IPv4 possui a função equivalente ao campo Limite de Salto (Hop Limit) do IPv6?,O campo TTL (Time to Live).
+O que acontece com o valor do campo Limite de Salto (Hop Limit) cada vez que o pacote passa por um roteador?,O valor é decrementado em 1 unidade.
+Qual é a principal utilidade prática do campo Limite de Salto (Hop Limit) no IPv6?,Evitar que pacotes fiquem trafegando em loop infinito na rede caso haja falha de roteamento.
+"No IPv6, qual é a diferença prática na entrega de pacotes destinados a um endereço Anycast em comparação a um endereço Multicast?","O Anycast entrega a mensagem para apenas um nó do grupo (o mais próximo), enquanto o Multicast entrega para todos os nós do grupo."
+"Como roteadores IPv6 não realizam fragmentação, o que o roteador faz quando recebe um pacote maior do que o link suporta?","Ele descarta o pacote e devolve uma mensagem de erro ICMPv6 ""Packet Too Big"" para que a origem faça a fragmentação."
+"Qual protocolo de segurança atua de forma opcional no IPv4, mas possui suporte nativo e obrigatório na arquitetura do IPv6?",O protocolo IPSec.
+"Na técnica de Tunelamento 6to4, onde operam o núcleo da rede e as redes de origem/destino?","As redes de origem e destino operam em IPv6, mas o núcleo da rede que as interliga opera em IPv4."
+"Na técnica de Pilha Dupla (Dual Stack), como ocorre a comunicação entre os dispositivos?","Eles conseguem se comunicar fim a fim (end-to-end), tanto utilizando o protocolo IPv4 quanto o IPv6 de forma nativa."
+Como são configurados os nós em uma rede com Pilha Dupla (Dual Stack)?,Cada nó IPv6/IPv4 é configurado simultaneamente com ambos os endereços (um IPv4 e um IPv6).
+Quais mecanismos o dispositivo usa para adquirir seu endereço IPv4 na Pilha Dupla?,"Utiliza mecanismos tradicionais do IPv4, como o DHCP."
+Quais mecanismos o dispositivo usa para adquirir seu endereço IPv6 na Pilha Dupla?,"Utiliza mecanismos do IPv6, como configuração manual, autoconfiguração stateless (SLAAC) e/ou DHCPv6."
+Qual tipo de registro DNS é utilizado especificamente para mapear nomes de domínio para endereços IPv6?,Registro AAAA (quad-A).
+Qual é a regra de preferência padrão em um sistema operacional configurado com Pilha Dupla (Dual-Stack)?,A preferência sempre será dada ao tráfego utilizando o protocolo IPv6 se ambos forem suportados.
+O que é o protocolo OSPF (Open Shortest Path First)?,"É um protocolo de roteamento dinâmico interno (IGP) do tipo Estado do Link (Link-State), baseado no algoritmo de Dijkstra."
+Qual é a principal função do protocolo OSPF em uma rede?,Sua principal função é permitir que os roteadores de uma mesma rede troquem informações de topologia entre si para calcular de forma automática o caminho mais rápido (menor custo) para o encaminhamento dos pacotes.
+O que faz o protocolo GRE (Generic Routing Encapsulation)?,Cria um túnel estático ponto a ponto para encapsular vários tipos de protocolos diferentes (como IPv6 dentro de IPv4).
+A configuração de um túnel GRE é manual ou automática?,"Manual (estática), gerando esforço proporcional à quantidade de túneis."
+"Pergunta: Qual é a técnica de tunelamento que cria um link ponto a ponto de forma estática/manual e se diferencia por ser genérica, ou seja, capaz de encapsular diversos tipos de protocolos (como IPv6, IPv4 e IS-IS)?",Resposta: Túnel GRE (Generic Routing Encapsulation).
+Característica marcante do Túnel GRE sobre protocolos,Podem encapsular vários protocolos.
+Como funciona a técnica de tunelamento Tunnel Broker?,Exige cadastro num provedor e fornece um script para configuração automática ou semi-automática (terceirizado).
+Qual técnica de tunelamento tem como diferencial a configuração manual/estática ponto a ponto e foi criada pela Cisco?,GRE
+Qual técnica de tunelamento tem como diferencial ser um serviço terceirizado via cadastro que usa scripts para configuração automática?,Tunnel Broker
+Qual técnica de tunelamento tem como diferencial pegar o teu IPv4 público e transformá-lo automaticamente em IPv6 usando o prefixo 2002::/16?,6to4
+Qual técnica de tunelamento tem como diferencial o uso de pacotes UDP para encapsular o IPv6 de forma automática e conseguir atravessar NAT?,Teredo
+Como funciona a técnica de tunelamento 6to4 seguindo a lógica de encapsulamento?,"Você usa o seu IPv4 para gerar um endereço IPv6 (com prefixo 2002), encapsula esse IPv6 dentro de um pacote IPv4 para atravessar a rede antiga, e na outra ponta a roupagem IPv4 é retirada para o pacote voltar a ser IPv6."
+O que significa dizer que o túnel GRE é estático?,"Significa que sua configuração é inteiramente manual, exigindo que o administrador defina os IPs de origem e destino na mão para cada túnel criado."
+"Em um cenário de transição, qual técnica deve ser habilitada para permitir que dispositivos IPv4 acessem a internet IPv6 (ou vice-versa)?",Tradução NAT64 (atuando em conjunto com o DNS64
+Qual recurso do IPv6 permite que o dispositivo configure seu endereço de forma automática usando o prefixo do roteador e o MAC?,Autoconfiguração (SLAAC)
+Para a comunicação e acesso básico à rede IPv6 o protocolo DHCPv6 é obrigatório ou dispensável?,Dispensável (a autoconfiguração resolve)
+Qual protocolo é usado no IPv6 para dar maior controle à rede corporativa e fornecer informações complementares como o DNS?,DHCPv6
+A afirmação de que o protocolo DHCPv6 é totalmente desnecessário no IPv6 está certa ou errada?,"Errada (ele ainda serve para controle, DNS e técnicas de transição)"
+Quais três protocolos do IPv4 tiveram suas funções incorporadas pelo ICMPv6?,"ARP, RARP e IGMP"
+Qual é o objetivo do Path MTU Discovery (PMTUD) no IPv6?,Descobrir o menor MTU do caminho para a origem ajustar o tamanho do pacote e evitar fragmentação
+"Onde rodam operacionalmente os protocolos e recursos NDP, SLAAC e Path MTU Discovery no IPv6?",Dentro do ICMPv6 (através de suas mensagens específicas)
+Pergunta: Por que é considerado um erro grave de configuração bloquear todo o tráfego do protocolo ICMPv6 nos firewalls (prática que era comum no IPv4)?,"Resposta: Porque o ICMPv6 agora incorpora funções vitais/obrigatórias para o funcionamento da rede, como a resolução de vizinhança (NDP), a autoconfiguração sem servidor (SLAAC) e a descoberta de tamanho de pacote (Path MTU Discovery)."
+Qual é o padrão moderno de QoS usado tanto no IPv4 (campo ToS) quanto no IPv6 (campo Traffic Class) que divide o tráfego em até 64 classes de prioridade?,DiffServ (Serviços Diferenciados)
+"Na arquitetura DiffServ, o que significa a sigla PHB (Per-Hop Behavior)?",O comportamento/tratamento que o roteador aplica ao pacote com base no DSCP
+O que faz o PHB EF (Expedited Forwarding) no DiffServ e para qual tráfego ele é ideal?,Garante prioridade máxima com baixa latência e baixa perda; ideal para voz (VoIP) e vídeo em tempo real
+O que faz o PHB AF (Assured Forwarding) no DiffServ?,"Garante reserva de banda para o tráfego, mas aceita algum atraso, dividindo os pacotes em classes com diferentes níveis de descarte"
+Qual é o objetivo da mensagem Router Solicitation (RS) no IPv6?,"Enviada por um dispositivo para solicitar informações dos roteadores da redeSolicitação de informações por parte de um roteador para os outros equipamentos, esperando como resposta um RA com dados de rotas, MTU, Hop Limite, entre outras."
+Qual é o objetivo da mensagem Router Advertisement (RA) no IPv6?,"Enviada pelos roteadores para anunciar dados de rotas, MTU e prefixo para autoconfiguração"
+Quem envia a mensagem Router Solicitation (RS) na rede IPv6?,O dispositivo/host cliente
+Quem envia a mensagem Router Advertisement (RA) na rede IPv6?,O roteador
+Qual é o objetivo da mensagem Neighbor Solicitation (NS) no IPv6?,"Solicitar a conversão de um endereço lógico (IP) em endereço MAC, testar conectividade ou verificar IPs duplicados"
+Qual é o objetivo da mensagem Neighbor Advertisement (NA) no IPv6?,Responder a um NS fornecendo o endereço MAC ou anunciar mudanças nas características do dispositivo
+Quais duas mensagens do NDP substituem a funcionalidade do antigo protocolo ARP do IPv4?,NS (Neighbor Solicitation) e NA (Neighbor Advertisement)
+Como o IPv6 utiliza a mensagem Neighbor Solicitation (NS) para identificar endereços IP duplicados (DAD)?,"O nó envia um NS para a rede antes de assumir o IP; se alguém responder com um NA, significa que o endereço já está em uso"
+O que faz o protocolo MLD (Multicast Listener Discovery) no IPv6?,"Gerencia os ouvintes de grupos multicast na rede local, controlando quem entra e sai dos grupos de transmissão"
+O que faz o recurso Mobility Support no IPv6?,"Cuida do gerenciamento de endereços de origem dos hosts dinamicamente, permitindo que eles mudem de rede sem perder a conexão ativa"
+O que faz o protocolo ARP no IPv4?,Resolve um endereço de camada de rede (IP) em um endereço de camada de enlace (MAC) na rede local
+Qual é o objetivo do pacote ARP Request (Solicitação)?,Perguntar para a rede toda qual dispositivo possui um determinado endereço IP e solicitar o seu endereço MAC
+Como é enviada a mensagem de ARP Request na rede local?,"Em Broadcast (para todas as estações), pois a máquina de origem ainda não sabe quem tem o IP procurado"
+Qual é o objetivo do pacote ARP Reply (Resposta) e como ele é enviado?,Responder à solicitação informando o endereço MAC correspondente ao IP; é enviado em Unicast (direto para quem perguntou)
+O que é a Tabela ARP (ou ARP Cache) mantida pelos dispositivos?,"Uma tabela na memória que armazena temporariamente os mapeamentos conhecidos de IP para MAC, evitando ter que refazer o ARP Request a cada pacote enviado"
+Pergunta: Qual a principal diferença entre os PHBs EF (Expedited Forwarding) e AF (Assured Forwarding) no DiffServ?,"Resposta: O EF oferece uma única classe de tratamento, priorizando baixa latência, baixo jitter e mínima perda, sem níveis de descarte. Já o AF divide o tráfego em classes e possui níveis de descarte (drop precedence), descartando primeiro os pacotes com menor prioridade em caso de congestionamento."
+"Qual protocolo faz a função inversa do ARP, descobrindo o IP a partir do endereço MAC?",RARP
+Qual é a função primária do protocolo ICMP no IPv4 (que dá base a ferramentas como o Ping e o Traceroute)?,"Atuar de forma complementar ao IP, reportando erros de entrega de pacotes e realizando testes de conectividade (troubleshooting)."
+"No protocolo ICMP, qual é o tipo numérico clássico da mensagem que indica o erro de ""Destination Unreachable"" (Destino Inalcançável)? ",Mensagem do Tipo 3.
+O protocolo ICMP pertence a qual camada da arquitetura TCP/IP?,Pertence à Camada de Rede (ou Internet).
+Como as mensagens do protocolo ICMP são encapsuladas?,Trafegam encapsuladas na carga útil (payload) do datagrama IP.
+"No protocolo ICMP, o que significa uma mensagem do Tipo 3?","Indica o erro de ""Destination Unreachable"" (Destino Inalcançável)."
+O protocolo ICMP serve para suportar quais recursos na rede?,"Recursos de controle do tráfego e tratamento de aspectos de status da rede.
+""Tratamento de aspectos de status da rede"" é o nome bonito e chique que a academia e as bancas dão para a função do ICMP de ser o dedo-duro da saúde da rede.
+Em termos práticos, significa que o ICMP fica monitorando a situação atual do tráfego e dos equipamentos. Se acontecer qualquer anomalia ou mudança de estado na rede, ele ""trata"" isso gerando um relatório (uma mensagem de aviso) e mandando de volta para quem originou o pacote."
+"Qual é o protocolo e a camada que o ataque ""Ping of Death"" explora para travar uma máquina?",Explora o protocolo ICMP na camada de Rede (Internet).
+"Em que consiste o ataque de Negação de Serviço (DoS) ""Ping of Death""?",No envio de um pacote ICMP malformado ou maior que o tamanho máximo permitido (65.535 bytes) para travar o destino.
+Qual recurso do ICMP no IPv4 serve para descobrir o tamanho máximo do pacote que pode passar pelos roteadores sem fragmentação?,O teste de MTU (Path MTU Discovery).
+"O que significa a mensagem ICMP ""Echo Request""?",Faz uma requisição para verificar se a máquina está ativa na rede.
+"O que significa a mensagem ICMP ""Echo Reply""?","Resposta ao Echo Request, confirmando que a máquina está ativa (juntos formam o PING)."
+"O que significa a mensagem ICMP ""Destination Unreachable""?",O destino não pode ser alcançado ou o pacote precisava ser fragmentado mas a flag DF estava ativa.
+"O que significa a mensagem ICMP ""Source Quench""?","Pedido para a origem diminuir o fluxo de pacotes (controle de congestionamento antigo, pouco usado hoje)."
+"O que significa a mensagem ICMP ""Redirect""?",Informa que o pacote foi roteado de forma errada e indica um caminho melhor.
+"O que significa a mensagem ICMP ""Time Exceeded""?",O campo TTL chegou a 0 e o pacote foi descartado (indica loop na rede).
+Qual é a finalidade de um Analista de TI executar o comando ping 127.0.0.1 (Loopback) em uma máquina?,Verificar se a placa de rede e a pilha TCP/IP locais estão instaladas e funcionando corretamente (não testa rede externa).
+"Em redes de computadores, o que a ferramenta PING mede quando exibe a métrica RTT?","Mede o Round-Trip Time, que é o tempo total que um pacote leva para ir até o destino e voltar (latência)."
+"Durante um diagnóstico com o PING, se o teste para IP direto (8.8.8.8) funciona mas para endereço web (www.google.com) falha, qual a conclusão?","A conectividade de rede está funcionando perfeitamente, o problema é restrito ao serviço de resolução de nomes (DNS)."
+"Se o PING funciona para IPs da rede local (LAN) mas falha para redes externas, onde provavelmente está a falha de configuração?","No Default Gateway (Roteador padrão), pois a máquina não sabe como encaminhar pacotes para fora da sua sub-rede."
+A falha ao executar o comando PING (sem Echo Reply) comprova indisponibilidade ou falta de conexão física com o destino?,"Não, garante apenas que o ICMP está bloqueado (ex: por Firewall), mas o servidor pode estar ativo e acessível via TCP/UDP."
+Qual a diferença de nomenclatura do comando que traça rotas no Linux/IOS e no Windows?,"No Linux/IOS é ""traceroute"" e no Windows é ""tracert""."
+Qual é o objetivo principal da ferramenta Traceroute/Tracert?,"Traçar a rota de um pacote na rede, mapeando todos os nós intermediários e medindo a latência até cada um."
+Em qual campo do cabeçalho IP o Traceroute baseia o seu funcionamento para descobrir os roteadores?,No campo TTL (Time to Live).
+Como o Traceroute mapeia o primeiro roteador da rota?,"Envia pacotes com TTL=1; o primeiro roteador decrementa para 0, descarta o pacote e responde com ICMP Time Exceeded."
+Qual mensagem ICMP os roteadores intermediários mandam de volta para o Traceroute quando o TTL zera?,ICMP Time Exceeded (Tempo Excedido).
+"Frente:O que é latência e o que o Ping mede?
+","Verso:Latência: tempo que um pacote leva para percorrer a rede (atraso na comunicação).Ping: mede o RTT (Round-Trip Time), ou seja, o tempo de ida e volta do pacote ICMP."
+Qual a principal diferença de execução entre o traceroute e o MTR?,"O traceroute é estático (executa uma vez e para), enquanto o MTR é dinâmico e monitora a rota continuamente em tempo real."
+Qual ferramenta combina o mapeamento do traceroute com o envio contínuo de pings para analisar perda de pacotes?,MTR (My Traceroute).
+"Pergunta: Na arquitetura de roteamento da Internet, o que é um Sistema Autônomo (AS)?",É um grupo de redes e roteadores que operam sob a regência e controle de uma única administração.
+Pergunta: Qual é o protocolo de roteamento padrão utilizado na Internet para realizar a comunicação interdomínio (entre diferentes Sistemas Autônomos / ASs)?,O protocolo BGP (Border Gateway Protocol).
+"Pergunta: Na arquitetura de roteamento da Internet, o que significa o conceito de Peering (Troca de Tráfego)?","É a interligação e o estabelecimento de um enlace direto entre duas redes (Sistemas Autônomos - ASs) para que elas troquem tráfego diretamente entre si, sem a necessidade de encaminhar os pacotes através da Internet global (trânsito)."
+Pergunta: Qual é o conceito de Ponto de Troca de Tráfego (PTT / IXP) na arquitetura da Internet?,"É uma infraestrutura física centralizada e neutra onde múltiplos Sistemas Autônomos (ASs) se conectam para realizar Peering (troca de tráfego) de forma barata e escalável, eliminando a necessidade de links diretos cabo a cabo entre cada rede."
+Pergunta: O que é o Border Gateway Protocol (BGP)?,É o protocolo de roteamento padrão utilizado na Internet para realizar a comunicação interdomínio (entre diferentes Sistemas Autônomos / ASs).
+O que significa a sigla CDN e qual sua função principal em concursos?,Content Delivery Network; rede de servidores distribuídos para entregar conteúdo mais rápido por proximidade geográfica.
+Qual o principal objetivo de usar uma CDN em termos de desempenho de rede?,Reduzir o tempo de latência (tempo de resposta) para o usuário final.
+Como a CDN ajuda o servidor de origem em relação ao tráfego?,Reduz o consumo de banda no servidor principal através do armazenamento em cache nos servidores de borda.
+Por que grandes corporações usam CDN em vez de construir datacenters em todas as regiões?,Porque construir grandes datacenters globais é inviável devido ao alto custo e logística.
+Qual o conceito-chave de eficiência trazido pelas CDNs segundo as bancas?,Proximidade geográfica (aproximar os recursos requisitados dos usuários).
+A CDN consiste na construção de novos datacenters próprios por parte da empresa corporativa?,Não; a empresa contrata uma infraestrutura terceirizada/colaborativa de servidores de borda (PoPs) já existentes para fazer cache.
+Qual é o mecanismo/conceito técnico fundamental que permite a uma CDN entregar recursos aos usuários a partir do servidor geograficamente mais próximo?,A utilização de Cache (armazenamento temporário de cópias dos dados e conteúdos mais acessados).
+Qual é a principal característica e objetivo de um Sistema Autônomo (AS) na Internet?,Criação de autonomia administrativa para que cada rede gerencie seu próprio ambiente e reduza suas tabelas de roteamento.
+Como um Sistema Autônomo (AS) consegue manter suas tabelas de roteamento internas reduzidas?,Conhecendo detalhadamente apenas os endereços da sua própria rede e delegando o tráfego externo para a hierarquia superior.
+"No roteamento de um AS, o que acontece se o ISP local não conhecer o IP de destino de um pacote?",O pacote é encaminhado para um ISP de hierarquia superior ou que detenha a faixa de endereços do destino.
+"Na arquitetura da Internet, o que são protocolos IGP (Intra-AS) e qual é o seu principal exemplo em provas?","São protocolos de roteamento Intradomínio, usados para rotear pacotes DENTRO de um mesmo Sistema Autônomo (AS). O principal exemplo cobrado é o OSPF."
+O que são protocolos EGP (Inter-AS) e qual é o seu principal exemplo na prática?,"São protocolos de roteamento Interdomínio, usados para conectar e rotear pacotes ENTRE Sistemas Autônomos (ASs) diferentes. O protocolo padrão da Internet para isso é o BGP."

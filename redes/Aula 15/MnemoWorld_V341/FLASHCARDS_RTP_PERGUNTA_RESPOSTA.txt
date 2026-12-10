@@ -1,0 +1,28 @@
+O que significa RTP?;Real-time Transport Protocol.
+Qual é a função do RTP?;Transportar áudio e vídeo em tempo real.
+A qual camada pertence o RTP?;Aplicação.
+Qual protocolo de transporte o RTP utiliza normalmente?;UDP.
+O RTP garante a entrega dos pacotes?;Não.
+O RTP garante a ordenação dos pacotes?;Não.
+O RTP fornece QoS por si só?;Não.
+O que o número de sequência do RTP ajuda a detectar?;Perda e ordem de pacotes.
+Para que serve o timestamp no RTP?;Indicar o instante de reprodução e auxiliar a sincronização.
+O que significa SSRC no RTP?;Synchronization Source.
+Quantos bits possui o SSRC no RTP?;32 bits.
+O RTP utiliza uma porta fixa?;Não. Utiliza portas dinâmicas, tradicionalmente pares.
+Qual é a relação tradicional entre portas RTP e RTCP?;O RTCP usa a porta RTP + 1.
+O RTP pode operar em unicast e multicast?;Sim.
+O que significa RTCP?;RTP Control Protocol.
+Qual é a função do RTCP?;Monitorar a sessão RTP e fornecer relatórios de qualidade.
+Quais métricas o RTCP relata?;Jitter, perda de pacotes e informações de atraso.
+O RTCP transporta áudio e vídeo?;Não.
+O RTCP corrige a perda de pacotes automaticamente?;Não. Apenas monitora e relata.
+Qual é a função do RTSP?;Controlar a reprodução de fluxos de mídia.
+Quais comandos de reprodução o RTSP utiliza?;PLAY, PAUSE e TEARDOWN.
+Qual é a porta padrão do RTSP?;554.
+O RTSP transporta diretamente o conteúdo multimídia?;Não. Controla o fluxo, mas não transporta a mídia.
+Qual protocolo protege o tráfego RTP?;SRTP.
+Quais propriedades de segurança o SRTP oferece?;Confidencialidade, integridade e autenticação.
+Quais são os três componentes funcionais do VoIP?;Sinalização, codec e transporte de mídia.
+Quais são dois protocolos de sinalização VoIP?;SIP e H.323.
+Qual é a função do codec no VoIP?;Codificar e decodificar a voz ou o vídeo.

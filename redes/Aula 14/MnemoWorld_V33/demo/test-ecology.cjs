@@ -1,0 +1,24 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const bundle=fs.readFileSync(__dirname+'/compiled-demo.js','utf8');
+const core=bundle.slice(0,bundle.indexOf('const storageKey='));
+const check=`
+const tiles=Array.from({length:MAP_SIZE*MAP_SIZE},()=>({kind:'empty',stage:0}));
+const g=makeGame(20,INITIAL_REGIONS);
+simulate(g,.2,tiles,1,()=>{},()=>{});
+const heart=g.vitality[ix(25,24)],desert=g.vitality[ix(36,25)];
+if(!(heart>.5&&desert===0))throw Error('Estado inicial incorreto');
+const spot=ix(28,27),edge=ix(31,27);
+const prior=g.vitality[edge];tiles[spot]={kind:'tree',stage:2,hp:105};
+for(let i=0;i<80;i++)simulate(g,.05,tiles,1,()=>{},()=>{});
+const early=g.vitality[edge];
+for(let i=0;i<800;i++)simulate(g,.05,tiles,1,()=>{},()=>{});
+const grown=g.vitality[edge];
+if(!(grown>early+.15))throw Error('A grama não se espalhou');
+if(g.vitality[ix(38,27)]>.03)throw Error('A grama chegou ao deserto distante');
+tiles[spot]={kind:'empty',stage:0};
+for(let i=0;i<1200;i++)simulate(g,.05,tiles,1,()=>{},()=>{});
+const degraded=g.vitality[edge];
+if(!(degraded<grown*.35))throw Error('O solo não perdeu vitalidade após destruição');
+console.log('REGENERATION_OK',JSON.stringify({heart,desert,prior,early,grown,degraded}));
+`;
+vm.runInNewContext(core+check,{console,Math,Map,Set,Float32Array,Date});

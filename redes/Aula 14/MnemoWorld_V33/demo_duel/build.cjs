@@ -1,0 +1,1 @@
+const fs=require('fs'),path=require('path');const root=path.resolve(__dirname,'..');fs.copyFileSync(path.join(root,'MnemoDuel_Arena_Demo.html'),path.join(root,'PREVIA_DUELO.html'));console.log('Prévia MnemoDuel V3.2 atualizada.');

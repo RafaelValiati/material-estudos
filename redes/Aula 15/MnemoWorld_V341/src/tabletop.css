@@ -1,0 +1,49 @@
+.mw-arena {color-scheme:dark;--line:#b1c5ef24;--mint:#9ad5c6}
+.mw-arena :is(.md-board,.board){
+  isolation:isolate;
+  background:radial-gradient(ellipse at 50% 108%,#293848 0,transparent 67%),
+    radial-gradient(ellipse at 50% -28%,#373244 0,transparent 68%),#18212e!important;
+  box-shadow:none!important;
+}
+.mw-arena :is(.md-board,.board)::before,.mw-arena :is(.md-board,.board)::after,
+.mw-arena :is(.md-board-inner-glow,.board-ambient,.md22-ambient){display:none!important}
+.mw-arena :is(.md-slot,.md31-demo-slot){
+  background:#b6c9eb04!important;border:1px solid var(--line)!important;
+  border-radius:12px!important;box-shadow:none!important;
+}
+.mw-arena :is(.md-unit,.minion){
+  border:1px solid #8296ad!important;border-radius:13px!important;
+  background:linear-gradient(156deg,#3c4d61,#273647 80%)!important;
+  box-shadow:0 3px 8px #0c131d55!important;
+  transition:translate .16s ease-out,border-color .16s,box-shadow .16s!important;
+}
+.mw-arena :is(.md-enemy.md-unit,.minion.enemy){background:linear-gradient(156deg,#504452,#352f40 80%)!important;border-color:#958499!important}
+.mw-arena :is(.md-ready,.minion.ready){border-color:var(--mint)!important;box-shadow:inset 0 -2px #9ad5c64d,0 3px 9px #101a2180!important}
+.mw-arena :is(.md-unit-art,.minion-art){filter:drop-shadow(0 2px 2px #10192455)}
+.mw-arena :is(.md-unit-name,.minion-name){color:#f5f2eb;text-shadow:none}
+.mw-arena :is(.md-unit-effect,.minion-text){color:#d2d7e2}
+.mw-arena :is(.md31-row-tag,.md31-demo-tag){
+  width:max-content;max-width:100%;justify-self:center;color:#afbbcc!important;background:transparent!important;
+  border:none!important;box-shadow:none!important;text-shadow:none!important;letter-spacing:.07em;
+}
+.mw-arena :is(.md-top-strip,.topbar,.md-toolbar){background:#111b28!important;border-color:#b1c5ef21!important;box-shadow:none!important}
+.mw-arena :is(.md-end-turn,#endBtn){
+  color:#102a2b!important;background:#aed5c7!important;border:1px solid #bcded3!important;border-radius:8px!important;
+  text-shadow:none!important;box-shadow:none!important;
+}
+.mw-arena :is(.md-end-turn,#endBtn):disabled{opacity:.5}
+.mw-arena :is(.md-hand-card,.md27-hand-card){transition:transform .17s ease-out,bottom .17s ease-out!important}
+.mw-arena :is(.md-selected,.md25-choose-slot,.md32-valid-target){border-color:#e9c995!important}
+.mw-arena :is(.md-unit,button):focus-visible{outline:2px solid #d4e3f4!important;outline-offset:3px}
+.mw-arena .mw-mana{background:#182937!important;border:1px solid #bad8e63f!important;box-shadow:none!important}
+.mw-arena .crystals i.full{filter:none!important}
+.mw-arena :is(.md-unit-shimmer,.md31-center-label:empty){visibility:hidden}
+.mw-arena :is(.duel-modal,.md-result,.result-card){background:#202c3a!important;border:1px solid #92a0b54d!important;box-shadow:0 12px 44px #07101c59!important}
+.duel-volume{display:inline-flex;align-items:center;width:55px;margin-inline:2px}
+.duel-volume input{accent-color:#a4cdbf;width:100%;cursor:pointer}
+@media(max-width:700px){.duel-volume{width:36px}}
+@media(hover:hover){.mw-arena :is(.md-unit,.minion):hover{translate:0 -2px}}
+@media(prefers-reduced-motion:reduce){
+  .mw-arena *, .mw-arena *::before,.mw-arena *::after,.battle-aim *{
+    animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}

@@ -1,0 +1,478 @@
+{
+  "creatures": [
+    [
+      "🦊",
+      "Raposa"
+    ],
+    [
+      "🦉",
+      "Coruja"
+    ],
+    [
+      "🐺",
+      "Lobo"
+    ],
+    [
+      "🐉",
+      "Dragão"
+    ],
+    [
+      "🐻",
+      "Urso"
+    ],
+    [
+      "🦂",
+      "Escorpião"
+    ],
+    [
+      "🦅",
+      "Falcão"
+    ],
+    [
+      "🦁",
+      "Leão"
+    ],
+    [
+      "🐯",
+      "Tigre"
+    ],
+    [
+      "🐈",
+      "Gato"
+    ],
+    [
+      "🐆",
+      "Leopardo"
+    ],
+    [
+      "🦝",
+      "Guaxinim"
+    ],
+    [
+      "🦡",
+      "Texugo"
+    ],
+    [
+      "🦇",
+      "Morcego"
+    ],
+    [
+      "🐗",
+      "Javali"
+    ],
+    [
+      "🦌",
+      "Cervo"
+    ],
+    [
+      "🐏",
+      "Carneiro"
+    ],
+    [
+      "🐐",
+      "Bode"
+    ],
+    [
+      "🐎",
+      "Corcel"
+    ],
+    [
+      "🦓",
+      "Zebra"
+    ],
+    [
+      "🦏",
+      "Rinoceronte"
+    ],
+    [
+      "🐘",
+      "Elefante"
+    ],
+    [
+      "🦛",
+      "Hipopótamo"
+    ],
+    [
+      "🦒",
+      "Girafa"
+    ],
+    [
+      "🦬",
+      "Bisão"
+    ],
+    [
+      "🐃",
+      "Búfalo"
+    ],
+    [
+      "🦣",
+      "Mamute"
+    ],
+    [
+      "🦥",
+      "Preguiça"
+    ],
+    [
+      "🦦",
+      "Lontra"
+    ],
+    [
+      "🦫",
+      "Castor"
+    ],
+    [
+      "🐇",
+      "Coelho"
+    ],
+    [
+      "🐿️",
+      "Esquilo"
+    ],
+    [
+      "🦔",
+      "Ouriço"
+    ],
+    [
+      "🐁",
+      "Camundongo"
+    ],
+    [
+      "🐼",
+      "Panda"
+    ],
+    [
+      "🐨",
+      "Coala"
+    ],
+    [
+      "🦘",
+      "Canguru"
+    ],
+    [
+      "🐒",
+      "Macaco"
+    ],
+    [
+      "🦍",
+      "Gorila"
+    ],
+    [
+      "🦧",
+      "Orangotango"
+    ],
+    [
+      "🐋",
+      "Baleia"
+    ],
+    [
+      "🐬",
+      "Golfinho"
+    ],
+    [
+      "🦈",
+      "Tubarão"
+    ],
+    [
+      "🐙",
+      "Polvo"
+    ],
+    [
+      "🦑",
+      "Lula"
+    ],
+    [
+      "🦀",
+      "Caranguejo"
+    ],
+    [
+      "🐢",
+      "Tartaruga"
+    ],
+    [
+      "🐊",
+      "Crocodilo"
+    ],
+    [
+      "🐍",
+      "Serpente"
+    ],
+    [
+      "🦎",
+      "Lagarto"
+    ],
+    [
+      "🐸",
+      "Sapo"
+    ],
+    [
+      "🐧",
+      "Pinguim"
+    ],
+    [
+      "🦜",
+      "Papagaio"
+    ],
+    [
+      "🦚",
+      "Pavão"
+    ],
+    [
+      "🦢",
+      "Cisne"
+    ],
+    [
+      "🦩",
+      "Flamingo"
+    ],
+    [
+      "🦋",
+      "Borboleta"
+    ],
+    [
+      "🪲",
+      "Besouro"
+    ],
+    [
+      "🐝",
+      "Abelha"
+    ],
+    [
+      "🕷️",
+      "Aranha"
+    ]
+  ],
+  "spells": [
+    [
+      "⚡",
+      "Raio"
+    ],
+    [
+      "❄️",
+      "Nevasca"
+    ],
+    [
+      "🔥",
+      "Chama"
+    ],
+    [
+      "📜",
+      "Pergaminho"
+    ],
+    [
+      "🌀",
+      "Vórtice"
+    ],
+    [
+      "☄️",
+      "Cometa"
+    ],
+    [
+      "💫",
+      "Clarão"
+    ],
+    [
+      "🔮",
+      "Oráculo"
+    ],
+    [
+      "🪄",
+      "Encanto"
+    ],
+    [
+      "💥",
+      "Impacto"
+    ],
+    [
+      "🧪",
+      "Elixir"
+    ],
+    [
+      "🕯️",
+      "Vigília"
+    ]
+  ],
+  "titles": [
+    [
+      "🗝️",
+      "da Chave"
+    ],
+    [
+      "👑",
+      "da Coroa"
+    ],
+    [
+      "🔔",
+      "do Sino"
+    ],
+    [
+      "🛡️",
+      "do Escudo"
+    ],
+    [
+      "⚔️",
+      "das Espadas"
+    ],
+    [
+      "🏹",
+      "do Arco"
+    ],
+    [
+      "💎",
+      "da Gema"
+    ],
+    [
+      "📖",
+      "do Livro"
+    ],
+    [
+      "🪶",
+      "da Pluma"
+    ],
+    [
+      "🧭",
+      "da Bússola"
+    ],
+    [
+      "🎭",
+      "da Máscara"
+    ],
+    [
+      "🏮",
+      "da Lanterna"
+    ],
+    [
+      "🪈",
+      "da Flauta"
+    ],
+    [
+      "🪙",
+      "da Moeda"
+    ],
+    [
+      "⚓",
+      "da Âncora"
+    ],
+    [
+      "🪞",
+      "do Espelho"
+    ],
+    [
+      "🪓",
+      "do Machado"
+    ],
+    [
+      "🧵",
+      "do Fio"
+    ],
+    [
+      "🏺",
+      "da Ânfora"
+    ],
+    [
+      "💍",
+      "do Anel"
+    ],
+    [
+      "🔱",
+      "do Tridente"
+    ],
+    [
+      "🦴",
+      "do Osso"
+    ],
+    [
+      "⚙️",
+      "da Engrenagem"
+    ],
+    [
+      "🪝",
+      "do Gancho"
+    ],
+    [
+      "🪘",
+      "do Tambor"
+    ]
+  ],
+  "themes": [
+    [
+      "🌙",
+      "do Luar"
+    ],
+    [
+      "🌊",
+      "das Marés"
+    ],
+    [
+      "🍃",
+      "do Bosque"
+    ],
+    [
+      "🌋",
+      "do Vulcão"
+    ],
+    [
+      "🌌",
+      "da Nebulosa"
+    ],
+    [
+      "🌅",
+      "da Aurora"
+    ],
+    [
+      "🏜️",
+      "das Dunas"
+    ],
+    [
+      "🌩️",
+      "da Tormenta"
+    ],
+    [
+      "🧊",
+      "do Gelo"
+    ],
+    [
+      "🌸",
+      "da Primavera"
+    ],
+    [
+      "🍂",
+      "do Outono"
+    ],
+    [
+      "🌫️",
+      "da Névoa"
+    ],
+    [
+      "🏔️",
+      "dos Picos"
+    ],
+    [
+      "🌈",
+      "do Arco-Íris"
+    ],
+    [
+      "🌻",
+      "do Sol"
+    ],
+    [
+      "🪸",
+      "do Recife"
+    ],
+    [
+      "🌑",
+      "do Eclipse"
+    ],
+    [
+      "🌠",
+      "das Estrelas"
+    ],
+    [
+      "🌵",
+      "do Oásis"
+    ],
+    [
+      "🍄",
+      "dos Fungos"
+    ]
+  ]
+}

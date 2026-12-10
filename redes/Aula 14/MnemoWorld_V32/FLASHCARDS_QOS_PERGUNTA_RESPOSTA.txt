@@ -1,0 +1,22 @@
+O que é latência em redes?;Atraso na transmissão dos pacotes.
+O que é jitter em redes?;Variação do atraso entre pacotes.
+O que é perda de pacotes?;Pacotes que não chegam ao destino.
+Para que serve o buffer de reprodução no VoIP?;Suavizar variações de atraso (jitter).
+O que o IntServ faz?;Reserva recursos por fluxo para oferecer QoS.
+Qual protocolo de sinalização o IntServ usa?;RSVP.
+O que significa RSVP?;Resource Reservation Protocol.
+Qual é uma limitação do IntServ?;Baixa escalabilidade devido à manutenção de estado por fluxo.
+Como o DiffServ diferencia o tráfego?;Classifica pacotes usando DSCP.
+Quantos bits tem o campo DSCP?;6 bits.
+Qual PHB é associado a tráfego de voz no DiffServ?;EF (Expedited Forwarding).
+O que faz a fila FIFO?;Atende os pacotes em ordem de chegada.
+Qual problema pode surgir na fila prioritária?;Starvation das filas de menor prioridade.
+O que significa WFQ?;Weighted Fair Queuing.
+O que é LLQ em QoS?;Fila de baixa latência, com prioridade limitada para tráfego sensível.
+Qual é o objetivo do Traffic Shaping?;Suavizar rajadas e reduzir congestionamentos.
+O que faz o Leaky Bucket?;Regulariza a saída em taxa constante no modelo clássico.
+O que acontece quando o buffer do Leaky Bucket enche?;Pacotes excedentes podem ser descartados.
+O que o Token Bucket acumula?;Tokens (fichas).
+Para que servem os tokens acumulados?;Permitir transmissões em rajadas.
+O que acontece quando o balde de tokens está cheio?;Tokens excedentes são descartados.
+Qual balde permite rajadas de tráfego?;Token Bucket.

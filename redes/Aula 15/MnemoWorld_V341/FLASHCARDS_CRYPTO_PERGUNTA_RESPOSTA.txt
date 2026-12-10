@@ -1,0 +1,31 @@
+O que significa TLS?;Transport Layer Security.
+Qual é a função principal do TLS?;Proteger a comunicação com confidencialidade, integridade e autenticação.
+Após o handshake TLS, qual tipo de criptografia protege os dados?;Criptografia simétrica.
+Quais são os principais protocolos do IPsec?;AH, ESP e IKE.
+O que o AH fornece no IPsec?;Autenticação e integridade; não fornece confidencialidade.
+O que o ESP pode fornecer no IPsec?;Confidencialidade, integridade e autenticação.
+Qual é a porta UDP usual do IKE?;500.
+Qual é a porta UDP do NAT-T no IPsec?;4500.
+Qual é o número de protocolo IP do ESP?;50.
+Qual é o número de protocolo IP do AH?;51.
+AES é um algoritmo simétrico ou assimétrico?;Simétrico.
+Qual é o tamanho do bloco do AES?;128 bits.
+Quais tamanhos de chave o AES aceita?;128, 192 e 256 bits.
+Quantas rodadas tem o AES-128?;10.
+Quantas rodadas tem o AES-192?;12.
+Quantas rodadas tem o AES-256?;14.
+O DES possui quantas rodadas?;16.
+Qual é o tamanho efetivo da chave do DES?;56 bits.
+O RC4 é uma cifra de fluxo ou de bloco?;Fluxo.
+Qual é o tamanho do hash MD5?;128 bits.
+Qual é o tamanho do hash SHA-1?;160 bits.
+Qual é o tamanho do hash SHA-256?;256 bits.
+Qual é o tamanho do hash SHA-512?;512 bits.
+Para que serve um salt em hashes de senha?;Adicionar aleatoriedade e dificultar tabelas pré-computadas.
+O RSA utiliza criptografia simétrica ou assimétrica?;Assimétrica.
+O que uma assinatura digital garante?;Autenticidade, integridade e não repúdio.
+O que é uma autoridade certificadora (AC)?;Entidade que emite e assina certificados digitais.
+Qual formato padrão de certificado digital estudamos?;X.509.
+Qual é a função do OCSP?;Consultar o status de revogação de um certificado.
+Qual é a porta padrão do LDAP com TLS direto?;636.
+Qual é a principal função de um SIEM?;Centralizar, normalizar e correlacionar eventos de segurança.

@@ -1,0 +1,81 @@
+/* MnemoWorld V1.0 | RTS clássico, tons terrosos e floresta mais próxima do feeling de Age of Empires */
+.fdef-wrapper{width:100%;color:#efe7d2;font-family:'DM Sans',system-ui,sans-serif}
+.fdef-overview{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-bottom:20px;flex-wrap:wrap}
+.fdef-label{max-width:680px}.fdef-kicker,.fdef-aside-label{display:block;font-size:10px;color:#b9aa7f;letter-spacing:.15em;font-weight:800;margin-bottom:10px}
+.fdef-label h1{margin:0 0 7px;font-size:clamp(25px,2.7vw,37px);font-weight:750;letter-spacing:-.04em;color:#f3ead6}
+.fdef-label p{margin:0;font-size:12px;line-height:1.65;color:#baa98b}
+.fdef-header-metrics{display:flex;align-items:stretch;flex-wrap:wrap;gap:8px}
+.fdef-header-metrics>div{background:linear-gradient(145deg,#4a3927,#322517);border:1px solid #7a6548;border-radius:11px;padding:12px 14px;min-width:95px}
+.fdef-header-metrics span{display:block;font-size:9px;letter-spacing:.09em;color:#bea980;font-weight:700;margin-bottom:6px}
+.fdef-header-metrics strong{font-size:19px;color:#f4e9d2;font-variant-numeric:tabular-nums}
+.fdef-layout{display:grid;grid-template-columns:minmax(0,1fr) 285px;gap:15px;align-items:start}
+.fdef-game-area{border:1px solid #3d5854;border-radius:14px;background:#1e1711;overflow:hidden;min-width:0;box-shadow:0 18px 48px #0004}
+.fdef-slim-bar{height:39px;background:linear-gradient(90deg,#46311d,#2f2117);border-bottom:1px solid #6c5236;display:flex;justify-content:space-between;align-items:center;padding:0 16px;color:#ead8b2;font-size:10px;font-weight:700;letter-spacing:.025em;gap:10px}
+.fdef-slim-bar span:last-child{color:#c2aa87}.fdef-live-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#d1c06f;box-shadow:0 0 7px #d8c779;margin-right:6px}
+.fdef-canvas-wrap{width:100%;height:clamp(490px,48vw,670px);position:relative;overflow:hidden;background:#26301e;touch-action:none}
+.fdef-canvas{display:block;cursor:crosshair;width:100%;height:100%;touch-action:none;outline:none}.fdef-canvas:focus-visible{outline:2px solid #c0ab7b;outline-offset:-3px}
+.fdef-map-label{position:absolute;left:18px;top:17px;pointer-events:none;border-radius:6px;font-size:10px;font-weight:850;letter-spacing:.11em;text-shadow:1px 2px 5px #0008;color:#ecd9ae}.fdef-map-label span{color:#b7a687;font-weight:500}
+.fdef-cam-controls{position:absolute;bottom:18px;right:17px;display:flex;gap:5px;background:#2d2218dd;padding:5px;border:1px solid #7a6547;border-radius:11px}
+.fdef-cam-controls button{width:31px;height:31px;border:0;border-radius:7px;color:#f4f4e5;background:#695136;font-size:20px;font-weight:800}.fdef-cam-controls button:hover{background:#846744}
+.fdef-minimap{position:absolute;bottom:16px;left:16px;border:1px solid #7f6c4a;background:#1d1712ea;padding:5px 5px 17px;border-radius:8px;box-shadow:0 9px 19px #07141ca6;pointer-events:none}
+.fdef-minimap canvas{display:block;width:143px;height:120px;object-fit:fill}.fdef-minimap span{position:absolute;left:9px;bottom:5px;font-size:8px;color:#cdb78d;letter-spacing:.12em;font-weight:800}
+.fdef-wave-overlay{position:absolute;right:12px;top:15px;background:#342019dd;border:1px solid #8d5b49;border-radius:10px;padding:11px 13px;min-width:155px;font-size:11px;color:#f0cfa3;font-weight:800;box-shadow:0 8px 15px #0003}.fdef-wave-track{height:4px;background:#5a4030;border-radius:20px;overflow:hidden;margin-top:9px}.fdef-wave-track div{height:100%;background:#d8b26a;border-radius:20px;transition:width .2s}
+.fdef-bottom{padding:17px;background:#211911;border-top:1px solid #5e4a33}
+.fdef-tools-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.fdef-tools-head div{display:grid;gap:5px}.fdef-tools-head span{font-size:9px;letter-spacing:.13em;color:#c2ae7c;font-weight:800}.fdef-tools-head strong{font-size:13px;color:#efe4cd;font-weight:600}
+.fdef-tool{border:1px solid #48616a;background:#4e3d2a;color:#e7d8b4;font-size:11px;font-weight:700;border-radius:8px;padding:9px 12px;white-space:nowrap}.fdef-tool.active{background:#6a5438;border-color:#c3ad74;color:#fff4dc}
+.fdef-plant-tray{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.fdef-plant-card{background:linear-gradient(160deg,#3c2e20,#241a14);border:1px solid #6f5a40;color:#f1e6d1;border-radius:11px;padding:12px 7px;min-height:123px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:5px;justify-content:center}.fdef-plant-card:hover{background:#5a4631;border-color:#baa06f}.fdef-plant-card.selected{border:2px solid #b4dc94;background:#4a3927;box-shadow:inset 0 0 0 1px #8c7348}.fdef-plant-card:disabled{opacity:.48}.fdef-plant-emoji{font-size:27px;line-height:1.1}.fdef-plant-card strong{font-size:11px;line-height:1.2}.fdef-plant-card>span:last-child{font-size:10px;color:#d7c97a;font-weight:700}.fdef-hint{margin:14px 2px 1px;font-size:10px;color:#c7b38c;line-height:1.5}
+.fdef-aside{display:flex;flex-direction:column;gap:13px}.fdef-side-panel{border:1px solid #314b53;background:#251b14;border-radius:14px;padding:18px 17px;box-shadow:0 12px 30px #0f09051c}
+.fdef-side-panel h2{font-size:18px;color:#f2e5cb;margin:0 0 9px}.fdef-side-panel>p{font-size:11px;color:#bca98a;line-height:1.65;margin:0 0 15px}.fdef-side-stats{display:flex;flex-direction:column;border-top:1px solid #5e4b33;margin:15px 0;padding-top:8px}.fdef-side-stats>span{padding:9px 0;display:flex;justify-content:space-between;font-size:11px;color:#c8b48e}.fdef-side-stats strong{color:#f2e0ad;font-size:13px}
+.fdef-primary-btn{width:100%;padding:14px;border:1px solid #b89b62;border-radius:10px;background:linear-gradient(120deg,#8d7347,#c0a36f);color:#20160f;font-size:12px;font-weight:800;box-shadow:0 5px 15px #3a261666}.fdef-primary-btn:not(:disabled):hover{filter:brightness(1.08)}
+.fdef-secondary-btn{width:100%;padding:11px;border:1px solid #856648;background:#3f2d1d;color:#efdfbf;border-radius:9px;font-weight:750;margin-top:8px}.fdef-help{color:#b9a586!important;font-size:10px!important;margin:12px 0 0!important}
+.fdef-synergy{display:flex;align-items:flex-start;gap:10px;padding:11px 0;border-top:1px solid #564230}.fdef-synergy:first-of-type{border-top:0}.fdef-synergy>span{font-size:22px;flex:none}.fdef-synergy div{display:grid;gap:5px}.fdef-synergy strong{font-size:11px;color:#eddcbe}.fdef-synergy small{font-size:10px;line-height:1.5;color:#b7a485}.fdef-earnings p{line-height:2.1!important}.fdef-earnings b{float:right;color:#dbc87f}
+@media(max-width:1330px){.fdef-layout{grid-template-columns:minmax(0,1fr) 235px}.fdef-canvas-wrap{height:570px}}
+@media(max-width:1050px){.fdef-layout{grid-template-columns:1fr}.fdef-aside{display:grid;grid-template-columns:1fr 1fr}.fdef-canvas-wrap{height:580px}.fdef-overview{align-items:flex-start}}
+@media(max-width:700px){.fdef-header-metrics{width:100%}.fdef-header-metrics>div{flex:1;min-width:78px}.fdef-canvas-wrap{height:460px}.fdef-aside{grid-template-columns:1fr}.fdef-slim-bar span:last-child{display:none}.fdef-plant-card{min-height:105px}.fdef-plant-card strong{font-size:9px}.fdef-plant-emoji{font-size:23px}.fdef-minimap canvas{width:107px;height:91px}.fdef-tools-head{flex-wrap:wrap}}
+/* V0.8: exploração lateral, zoom panorâmico e HUD mais fluido. */
+.fdef-canvas-wrap{height:clamp(550px,57vw,780px);background:radial-gradient(circle at center,#4d5b36 2%,#1f160f 92%)}
+.fdef-game-area{border-radius:20px;box-shadow:0 22px 65px #0006}
+.fdef-cam-controls{border-radius:14px;padding:6px;box-shadow:0 8px 26px #0008}
+.fdef-cam-controls button{width:35px;height:35px;border-radius:9px}
+.fdef-expand-tool{margin-top:12px;width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;border-radius:13px;border:1px solid #8a7653;background:linear-gradient(112deg,#4c3b2a,#34261c);color:#f0e3c8;padding:14px 16px;text-align:left;font-size:12px;cursor:pointer}
+.fdef-expand-tool:hover{background:linear-gradient(112deg,#64503b,#4b3828)}
+.fdef-expand-tool.active{background:linear-gradient(112deg,#7b6443,#5c4a31);border-color:#d3ba7f;box-shadow:0 0 0 2px #c7b17121}
+.fdef-expand-tool:disabled{opacity:.42;cursor:not-allowed}
+.fdef-expand-tool span:first-child{font-size:13px}.fdef-expand-tool span:last-child{font-size:11px;color:#ddc483}
+.fdef-plant-card{border-radius:15px}
+@media(max-width:1050px){.fdef-canvas-wrap{height:590px}}
+@media(max-width:700px){.fdef-canvas-wrap{height:500px}.fdef-expand-tool{align-items:flex-start;flex-direction:column}}
+
+/* V0.9 original pixel-art assets */
+.fdef-canvas { image-rendering: auto; }
+.fdef-plant-sprite {width:64px;height:64px;object-fit:contain;image-rendering:auto;display:block;margin:auto;}
+.fdef-plant-card.selected {border-color:#c9b07c;box-shadow:0 0 0 1px #9c8051;}
+
+/* V1.1 · AOE-inspired classic RTS presentation: artwork is original. */
+.fdef-layout{grid-template-columns:minmax(0,1fr) 260px;gap:12px}
+.fdef-game-area{border:2px solid #726243;border-radius:8px;background:#2e3424;box-shadow:0 18px 55px #0007}
+.fdef-canvas-wrap{height:clamp(560px,57vw,810px);background:#46513a}
+.fdef-canvas{image-rendering:auto}
+.fdef-plant-sprite{width:77px;height:67px;object-fit:contain;image-rendering:auto;filter:drop-shadow(0 4px 5px #0008)}
+.fdef-plant-card{border-radius:7px;min-height:143px;background:linear-gradient(160deg,#463e2f,#252018);border:1px solid #806c45;box-shadow:inset 0 1px #bda36d22}
+.fdef-plant-card.selected{border:2px solid #d0b77b;background:#655039}
+.fdef-bottom{background:linear-gradient(#3d3428,#28241c)}
+.fdef-minimap{border:2px ridge #8c7a53;border-radius:4px;background:#211c13e9;box-shadow:0 8px 22px #0009}
+.fdef-foliage{color:#d8b57b}
+.fdef-primary-btn{background:linear-gradient(#c5ad79,#987746);border:1px solid #d4bb89;color:#251c12}
+.fdef-side-panel{border:1px solid #6f5d3c;border-radius:8px;background:linear-gradient(#342c22,#211d19)}
+.fdef-cam-controls{background:#2e261bdd;border-color:#87724b;border-radius:6px}
+.fdef-cam-controls button{border-radius:3px;background:#6c5435}
+.fdef-expand-tool{border-radius:7px}
+@media(max-width:1050px){.fdef-layout{grid-template-columns:1fr}.fdef-canvas-wrap{height:620px}}
+@media(max-width:700px){.fdef-canvas-wrap{height:490px}.fdef-plant-sprite{width:56px;height:53px}.fdef-plant-card{min-height:111px}}
+
+/* V1.3 Small Trees: sprites suavizados, tons de RTS clássico */
+.fdef-plant-sprite{image-rendering:auto;filter:drop-shadow(1px 4px 2px #0e1b0c88)}
+.fdef-canvas{image-rendering:auto}
+.fdef-plant-card.selected{outline:1px solid #dfc88c;outline-offset:-4px}
+
+/* V1.7: habitantes da mata */
+.fdef-guardian-portrait{display:flex;gap:13px;align-items:center;padding:13px;border:1px solid #665e43;border-radius:13px;background:linear-gradient(115deg,#493b2b,#2f342b);margin:15px 0 20px;}
+.fdef-guardian-portrait img{width:68px;height:86px;object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 7px 4px #0006)}
+.fdef-guardian-portrait strong{display:block;font-size:13px;color:#efe0b8;margin-bottom:7px}.fdef-guardian-portrait small{color:#bac5ac;line-height:1.5;font-size:10px;display:block}

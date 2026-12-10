@@ -1,0 +1,21 @@
+const assert=require('node:assert/strict'),load=require('./load-arena.cjs');const d=load('duelEngine');
+const info=(kind,effect,props={})=>({kind,rarity:'common',name:effect,art:kind==='spell'?'✨':'🐱',cost:1,attack:1,hp:4,effect,effectText:effect,...props});
+const cards=[{id:'normal',front:'Um',back:'1',arenaCard:info('minion','none')},{id:'heal',front:'Dois',back:'2',arenaCard:info('spell','heal',{healPower:5})},{id:'bolt',front:'Tres',back:'3',arenaCard:info('spell','bolt',{spellPower:3,effectTarget:'chosen'})},{id:'draw',front:'Quatro',back:'4',arenaCard:info('spell','draw',{drawCount:2})},{id:'battle',front:'Cinco',back:'5',arenaCard:info('minion','bolt')}];
+function base(){let s=d.newDuel(cards,()=>.22);s.hand=cards.map(c=>c.id);s.drawPile=['normal','heal','bolt','draw'];s.mana=8;s.maxMana=8;s.foes=[{id:'enemy',name:'Espectro',art:'👻',side:'enemy',ready:true,slot:0,cost:1,attack:2,hp:8,maxHp:8,rarity:'common'}];s.allies=[{id:'ally',name:'Guardião',art:'🐺',side:'ally',ready:true,slot:0,cost:1,attack:2,hp:2,maxHp:8,rarity:'common'}];return s;}
+let s=base(),res=d.resolveChallenge(s,'normal',true,undefined,4);
+assert.equal(res.hand.length,4);assert.equal(res.drawPile.length,4,'Não compra após acerto');assert.equal(res.allies.at(-1).slot,4);
+res=d.resolveChallenge(base(),'normal',false);assert.equal(res.drawPile.length,5);assert.equal(res.hand.length,4,'Não compra após erro');assert.equal(res.mana,7);
+assert.equal(d.requiresEffectTarget(d.cardInfo(s.allCards.heal)),true);
+assert.strictEqual(d.resolveChallenge(s,'heal',true),s,'Não joga cura sem alvo');
+res=d.resolveChallenge(s,'heal',true,{kind:'unit',id:'ally'});assert.equal(res.allies[0].hp,7);assert.equal(res.lastEffect.visual,'heal');assert.equal(res.lastEffect.targetId,'ally');assert.equal(res.hand.length,4);
+res=d.resolveChallenge(base(),'bolt',true,{kind:'unit',id:'enemy'});assert.equal(res.foes[0].hp,5);assert.equal(res.lastEffect.visual,'damage');assert.equal(res.lastEffect.targetId,'enemy');
+s=base();assert.strictEqual(d.resolveChallenge(s,'battle',true,undefined,5),s,'Lacaio com grito de guerra direcionado exige alvo');
+res=d.resolveChallenge(s,'battle',true,{kind:'unit',id:'enemy'},5);assert.equal(res.foes[0].hp,6);assert.equal(res.allies.at(-1).slot,5);
+res=d.resolveChallenge(base(),'draw',true);assert.equal(res.hand.length,6,'Magia compra exatamente as cartas da habilidade');assert.equal(res.drawPile.length,2);
+s=base();s.foes[0].slot=2;const rear={id:'rear',name:'Retaguarda',art:'🦊',side:'ally',ready:true,slot:7,cost:1,attack:3,hp:5,maxHp:5,rarity:'common'};s.allies=[rear];
+assert.equal(d.canHitHero(s,'ally','rear'),false);assert.strictEqual(d.attack(s,'ally','rear',{kind:'hero'}),s);
+s.allies[0].slot=1;assert.equal(d.canHitHero(s,'ally','rear'),true);res=d.attack(s,'ally','rear',{kind:'hero'});assert.equal(res.enemyHp,s.enemyHp-3);
+s.foes[0].slot=1;assert.equal(d.canHitHero(s,'ally','rear'),false);assert.strictEqual(d.attack(s,'ally','rear',{kind:'hero'}),s);
+res=d.attack(s,'ally','rear',{kind:'unit',id:'enemy'});assert.equal(res.foes[0].hp,5,'Pode atacar criatura da frente ou retaguarda');
+s=base();s.foes[0].slot=7;s.allies=[];assert.equal(d.canHitHero(s,'enemy','enemy'),true);s.foes[0].slot=0;assert.equal(d.canHitHero(s,'enemy','enemy'),true);
+console.log('V32_EFFECTS_OK',{healingTargets:true,chosenBolt:true,battlecryTargets:true,drawOnlyOnEffect:true,noAutoDraw:true,columnProtection:true});

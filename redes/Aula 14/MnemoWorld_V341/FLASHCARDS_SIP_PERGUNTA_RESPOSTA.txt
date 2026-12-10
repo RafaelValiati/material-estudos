@@ -1,0 +1,20 @@
+Qual é a principal função do SIP?;Estabelecer, modificar e encerrar sessões multimídia.
+Qual organização padronizou o SIP?;IETF.
+A qual camada pertence o SIP?;Camada de aplicação.
+Qual é o formato das mensagens SIP?;Texto ASCII.
+Com qual protocolo web a sintaxe SIP se parece?;HTTP.
+Qual é a porta padrão do SIP sem TLS?;5060 (UDP ou TCP).
+Qual é a porta padrão do SIP com TLS (SIPS)?;5061 (normalmente TCP).
+O SIP transporta áudio e vídeo?;Não. Ele realiza sinalização; a mídia pode ser transportada pelo RTP.
+O SIP garante QoS?;Não.
+Qual método SIP inicia uma chamada?;INVITE.
+Qual método SIP encerra uma chamada estabelecida?;BYE.
+Qual método SIP cancela uma solicitação pendente?;CANCEL.
+Qual método SIP confirma a resposta final ao INVITE?;ACK.
+Qual método SIP registra o endereço de contato?;REGISTER.
+Qual método SIP consulta capacidades de um terminal?;OPTIONS.
+O que faz um servidor Proxy SIP?;Intermedeia e encaminha requisições SIP.
+O que faz um servidor Registrar SIP?;Registra a localização e o endereço de contato do usuário.
+O que faz um servidor Redirect SIP?;Informa ao cliente para onde redirecionar a requisição.
+No SIP, o que faz o User Agent Client (UAC)?;Envia requisições SIP.
+No SIP, o que faz o User Agent Server (UAS)?;Recebe requisições SIP e envia respostas.

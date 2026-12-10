@@ -1,0 +1,4 @@
+.arena-glyph{display:inline-block;position:relative;line-height:1;vertical-align:middle}.arena-glyph i{position:absolute;font:normal .31em/1 sans-serif;right:-.4em;bottom:0}.arena-glyph i:first-child{left:-.4em;right:auto;top:0;bottom:auto}
+.pet-sprite{display:inline-block;width:1.15em;height:1.15em;vertical-align:-.14em;background-repeat:no-repeat;background-size:1000% 2500%}
+
+.fallen-note{display:block;pointer-events:none;max-width:100%;padding:4px;text-align:center;line-height:1.2;font:600 clamp(10px,.8vw,13px)/1.2 system-ui;color:#e9bdab;overflow-wrap:anywhere}
